@@ -1,0 +1,107 @@
+{
+	"christmasPacks": {
+		"FrostbearPack": {"CookiePrice": 70000, "Cookies": 2500, "Present": "FreddyFrostbear", "Price": 49, "Souls": 10, "Title": "FROSTBEAR PACK!", "Unit": "Freddy Frostbear"},
+		"IcetrapPack": {"CookiePrice": 150000, "Cookies": 2500, "Present": "IcetrapPresent", "Price": 49, "Souls": 10, "Title": "ICETRAP PACK!", "Unit": "Icetrap"}
+	},
+	"christmasShop": {
+		"1kTokens": {"Cookies": 10000},
+		"200Tokens": {"Cookies": 2000},
+		"20kTokens": {"Cookies": 250000},
+		"5kTokens": {"Cookies": 50000},
+		"IceSouls100": {"Amount": 100, "Item": "IceSouls"},
+		"IceSouls25": {"Amount": 25, "Item": "IceSouls"},
+		"IceSouls250": {"Amount": 250, "Item": "IceSouls"},
+		"IceSouls50": {"Amount": 50, "Item": "IceSouls"},
+		"IceSouls500": {"Amount": 500, "Item": "IceSouls"},
+		"LuckPotion": {"Amount": 1, "Item": "LuckPotion"},
+		"SuperLuckPotion": {"Amount": 1, "Item": "SuperLuckPotion"}
+	},
+	"shop": {
+		"ApexPackPrice": 15000,
+		"Chances": {"Epic": 15, "Mythic": 4, "Rare": 40, "Secret": 1, "Uncommon": 40},
+		"PhantomPresentStand": {
+			"Present": "ExclusivePack2",
+			"Price": 1000,
+			"Quantities": [1, 3, 8]
+		},
+		"PresentMerchant": {
+			"Exclude": {
+				"AFKPresent": true,
+				"AlienHelpy": true,
+				"America": true,
+				"ApexPack": true,
+				"ApexPresent": true,
+				"BirthdayPresent": true,
+				"BonnetPresent": true,
+				"BountyMangle": true,
+				"Christmas1": true,
+				"ClanSeason1": true,
+				"ClanSeason2": true,
+				"ClanSeason3": true,
+				"ClanSeason4": true,
+				"ClanSeason5": true,
+				"ClanSeason9": true,
+				"ClowntrapPresent": true,
+				"CommandoEndo": true,
+				"DinoPalsPresent": true,
+				"EasterFreddles": true,
+				"Endless1": true,
+				"ExclusivePack1": true,
+				"ExclusivePack2": true,
+				"ExclusivePack3": true,
+				"ExclusivePack4": true,
+				"ExclusivePack5": true,
+				"ExclusivePack6": true,
+				"ExclusivePack7": true,
+				"ExclusivePack8": true,
+				"ExclusivePack9": true,
+				"Festive": true,
+				"FlameEmpress": true,
+				"FreddyFrostbear": true,
+				"Greek1": true,
+				"GrimmFoxyPresent": true,
+				"IcetrapPresent": true,
+				"JackiePresent": true,
+				"LolbitPresent": true,
+				"Military": true,
+				"PVPPresent1": true,
+				"PVPPresent2": true,
+				"Prehistoric1": true,
+				"SSOrvillePresent": true,
+				"ScarecrowFoxyPresent": true,
+				"ScrapBaby": true,
+				"SentinelBonnie": true,
+				"SoulmatePuppet": true,
+				"Space1": true,
+				"SpringTrooper": true,
+				"Summer": true,
+				"TriceratopsChicaPresent": true,
+				"VannyPresent": true,
+				"VengefulScottPresent": true,
+				"WarMachineFoxy": true,
+				"Western": true,
+				"Witch Toy Chica": true,
+				"ZeusFredeus": true
+			},
+			"Limit": 1,
+			"Slots": 4
+		},
+		"Prices": {"Apex": 500000, "Epic": 1000, "Forgotten": 1000000, "Mythic": 5000, "Nightmare": 25000, "Rare": 500, "Secret": 15000, "Uncommon": 250},
+		"Slots": [
+			{"Kind": "Present", "Limit": 15, "Name": "Corrupted", "Price": 1000},
+			{
+				"Kind": "Tower",
+				"Limit": 1,
+				"Pool": ["Abyssal Foxy", "Flipside Freddy", "Into the Pool", "Overclocked Puppeteer", "The King", "ITP Springbonnie", "Carnie", "Sun Guardian Freddy"],
+				"Price": 25000
+			}
+		],
+		"UnlimitedPresentMerchant": {
+			"Pool": ["AFKPresent", "PVPPresent1", "PVPPresent2", "Endless1", "BlightedPresent", "Glitched", "PiratePresent", "TitanicPresent", "GaiaPresent"],
+			"PresentLimits": {"GaiaPresent": 200},
+			"PresentPrices": {"GaiaPresent": 25000},
+			"Price": 1000,
+			"Slots": 4
+		}
+	}
+}

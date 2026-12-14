@@ -1,0 +1,439 @@
+{
+	"christmas": [
+		{"Cookies": 3000, "Goal": 1, "Key": "Visit", "Task": "Visit", "Text": "Visit the Christmas Pass", "XP": 20},
+		{"Cookies": 5000, "Goal": 1, "Key": "Advent", "Task": "Advent", "Text": "Claim an advent calendar day", "XP": 30},
+		{"Cookies": 7000, "Goal": 15, "Key": "Play15", "Task": "Minutes", "Text": "Play for 15 minutes", "XP": 40},
+		{"Cookies": 12000, "Goal": 45, "Key": "Play45", "Task": "Minutes", "Text": "Play for 45 minutes", "XP": 60},
+		{"Cookies": 6000, "Goal": 10, "Key": "Summon", "Task": "Summon", "Text": "Do 10 Christmas summons", "XP": 40},
+		{"Cookies": 4000, "Goal": 3, "Key": "Enchant", "Task": "Enchant", "Text": "Use the Christmas enchanter 3 times", "XP": 30}
+	],
+	"clan": {
+		"Beat_1_1": {
+			"Message": "Beat game 1 night 1",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_1_1_1": {
+			"Message": "Beat game 1 night 1 alone",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_1_1_2": {
+			"Message": "Beat game 1 night 1 with 1 other player",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_1_1_3": {
+			"Message": "Beat game 1 night 1 with 2 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_1_1_4": {
+			"Message": "Beat game 1 night 1 with 3 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_1_2": {
+			"Message": "Beat game 1 night 2",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_1_2_1": {
+			"Message": "Beat game 1 night 2 alone",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_1_2_2": {
+			"Message": "Beat game 1 night 2 with 1 other player",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_1_2_3": {
+			"Message": "Beat game 1 night 2 with 2 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_1_2_4": {
+			"Message": "Beat game 1 night 2 with 3 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_1_3": {
+			"Message": "Beat game 1 night 3",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_1_3_1": {
+			"Message": "Beat game 1 night 3 alone",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_1_3_2": {
+			"Message": "Beat game 1 night 3 with 1 other player",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_1_3_3": {
+			"Message": "Beat game 1 night 3 with 2 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_1_3_4": {
+			"Message": "Beat game 1 night 3 with 3 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_1_4": {
+			"Message": "Beat game 1 night 4",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_1_4_1": {
+			"Message": "Beat game 1 night 4 alone",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_1_4_2": {
+			"Message": "Beat game 1 night 4 with 1 other player",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_1_4_3": {
+			"Message": "Beat game 1 night 4 with 2 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_1_4_4": {
+			"Message": "Beat game 1 night 4 with 3 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_1_5": {
+			"Message": "Beat game 1 night 5",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_1_5_1": {
+			"Message": "Beat game 1 night 5 alone",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_1_5_2": {
+			"Message": "Beat game 1 night 5 with 1 other player",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_1_5_3": {
+			"Message": "Beat game 1 night 5 with 2 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_1_5_4": {
+			"Message": "Beat game 1 night 5 with 3 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_1_6": {
+			"Message": "Beat game 1 night 6",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_1_6_1": {
+			"Message": "Beat game 1 night 6 alone",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_1_6_2": {
+			"Message": "Beat game 1 night 6 with 1 other player",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_1_6_3": {
+			"Message": "Beat game 1 night 6 with 2 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_1_6_4": {
+			"Message": "Beat game 1 night 6 with 3 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_2_1": {
+			"Message": "Beat game 2 night 1",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_2_1_1": {
+			"Message": "Beat game 2 night 1 alone",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_2_1_2": {
+			"Message": "Beat game 2 night 1 with 1 other player",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_2_1_3": {
+			"Message": "Beat game 2 night 1 with 2 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_2_1_4": {
+			"Message": "Beat game 2 night 1 with 3 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_2_2": {
+			"Message": "Beat game 2 night 2",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_2_2_1": {
+			"Message": "Beat game 2 night 2 alone",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_2_2_2": {
+			"Message": "Beat game 2 night 2 with 1 other player",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_2_2_3": {
+			"Message": "Beat game 2 night 2 with 2 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_2_2_4": {
+			"Message": "Beat game 2 night 2 with 3 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_2_3": {
+			"Message": "Beat game 2 night 3",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_2_3_1": {
+			"Message": "Beat game 2 night 3 alone",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_2_3_2": {
+			"Message": "Beat game 2 night 3 with 1 other player",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_2_3_3": {
+			"Message": "Beat game 2 night 3 with 2 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_2_3_4": {
+			"Message": "Beat game 2 night 3 with 3 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_2_4": {
+			"Message": "Beat game 2 night 4",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_2_4_1": {
+			"Message": "Beat game 2 night 4 alone",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_2_4_2": {
+			"Message": "Beat game 2 night 4 with 1 other player",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_2_4_3": {
+			"Message": "Beat game 2 night 4 with 2 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_2_4_4": {
+			"Message": "Beat game 2 night 4 with 3 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_2_5": {
+			"Message": "Beat game 2 night 5",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_2_5_1": {
+			"Message": "Beat game 2 night 5 alone",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_2_5_2": {
+			"Message": "Beat game 2 night 5 with 1 other player",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_2_5_3": {
+			"Message": "Beat game 2 night 5 with 2 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_2_5_4": {
+			"Message": "Beat game 2 night 5 with 3 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_2_6": {
+			"Message": "Beat game 2 night 6",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_2_6_1": {
+			"Message": "Beat game 2 night 6 alone",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_2_6_2": {
+			"Message": "Beat game 2 night 6 with 1 other player",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_2_6_3": {
+			"Message": "Beat game 2 night 6 with 2 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_2_6_4": {
+			"Message": "Beat game 2 night 6 with 3 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_3_1": {
+			"Message": "Beat game 3 night 1",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_3_1_1": {
+			"Message": "Beat game 3 night 1 alone",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_3_1_2": {
+			"Message": "Beat game 3 night 1 with 1 other player",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_3_1_3": {
+			"Message": "Beat game 3 night 1 with 2 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_3_1_4": {
+			"Message": "Beat game 3 night 1 with 3 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_3_2": {
+			"Message": "Beat game 3 night 2",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_3_2_1": {
+			"Message": "Beat game 3 night 2 alone",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_3_2_2": {
+			"Message": "Beat game 3 night 2 with 1 other player",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_3_2_3": {
+			"Message": "Beat game 3 night 2 with 2 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_3_2_4": {
+			"Message": "Beat game 3 night 2 with 3 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_3_3": {
+			"Message": "Beat game 3 night 3",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_3_3_1": {
+			"Message": "Beat game 3 night 3 alone",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_3_3_2": {
+			"Message": "Beat game 3 night 3 with 1 other player",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_3_3_3": {
+			"Message": "Beat game 3 night 3 with 2 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_3_3_4": {
+			"Message": "Beat game 3 night 3 with 3 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_3_4": {
+			"Message": "Beat game 3 night 4",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_3_4_1": {
+			"Message": "Beat game 3 night 4 alone",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_3_4_2": {
+			"Message": "Beat game 3 night 4 with 1 other player",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_3_4_3": {
+			"Message": "Beat game 3 night 4 with 2 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_3_4_4": {
+			"Message": "Beat game 3 night 4 with 3 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_3_5": {
+			"Message": "Beat game 3 night 5",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_3_5_1": {
+			"Message": "Beat game 3 night 5 alone",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_3_5_2": {
+			"Message": "Beat game 3 night 5 with 1 other player",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_3_5_3": {
+			"Message": "Beat game 3 night 5 with 2 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_3_5_4": {
+			"Message": "Beat game 3 night 5 with 3 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_3_6": {
+			"Message": "Beat game 3 night 6",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_3_6_1": {
+			"Message": "Beat game 3 night 6 alone",
+			"Reward": {"ClanPoints": 2}
+		},
+		"Beat_3_6_2": {
+			"Message": "Beat game 3 night 6 with 1 other player",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_3_6_3": {
+			"Message": "Beat game 3 night 6 with 2 other players",
+			"Reward": {"ClanPoints": 5}
+		},
+		"Beat_3_6_4": {
+			"Message": "Beat game 3 night 6 with 3 other players",
+			"Reward": {"ClanPoints": 5}
+		}
+	},
+	"normal": {
+		"Enchants1": {
+			"Message": "Enchant a tower 5 times",
+			"Requirement": 5,
+			"Reward": {"Tokens": 20000, "XP": 30}
+		},
+		"Enchants2": {
+			"Message": "Enchant a tower 12 times",
+			"Requirement": 12,
+			"Reward": {"Tokens": 50000, "XP": 75}
+		},
+		"Enchants3": {
+			"Message": "Enchant a tower 25 times",
+			"Requirement": 25,
+			"Reward": {"Tokens": 100000, "XP": 150}
+		},
+		"Remnants1": {
+			"Message": "Use 2 remnants",
+			"Requirement": 2,
+			"Reward": {"Tokens": 20000, "XP": 30}
+		},
+		"Remnants2": {
+			"Message": "Use 4 remnants",
+			"Requirement": 4,
+			"Reward": {"Tokens": 50000, "XP": 75}
+		},
+		"Remnants3": {
+			"Message": "Use 7 remnants",
+			"Requirement": 7,
+			"Reward": {"Tokens": 100000, "XP": 150}
+		},
+		"Summon1": {
+			"Message": "Summon 5 times",
+			"Requirement": 5,
+			"Reward": {"Tokens": 20000, "XP": 30}
+		},
+		"Summon10": {
+			"Message": "Summon 25 times",
+			"Requirement": 25,
+			"Reward": {"Tokens": 100000, "XP": 150}
+		},
+		"Summon5": {
+			"Message": "Summon 15 times",
+			"Requirement": 15,
+			"Reward": {"Tokens": 50000, "XP": 75}
+		},
+		"Win1": {
+			"Message": "Win 5 games",
+			"Requirement": 5,
+			"Reward": {"Tokens": 20000, "XP": 30}
+		},
+		"Win2": {
+			"Message": "Win 10 games",
+			"Requirement": 10,
+			"Reward": {"Tokens": 50000, "XP": 75}
+		},
+		"Win3": {
+			"Message": "Win 20 games",
+			"Requirement": 20,
+			"Reward": {"Tokens": 100000, "XP": 150}
+		}
+	},
+	"rewardTiers": {
+		"Easy": {"Tokens": 20000, "XP": 30},
+		"Hard": {"Tokens": 100000, "XP": 150},
+		"Medium": {"Tokens": 50000, "XP": 75}
+	}
+}

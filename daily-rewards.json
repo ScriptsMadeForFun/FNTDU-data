@@ -1,0 +1,74 @@
+{
+	"adventCalendar": [
+		{"Amount": 1000, "Type": "Cookies"},
+		{"Amount": 5, "Name": "Souls", "Type": "Item"},
+		{"Amount": 1, "Name": "LuckPotion", "Type": "Item"},
+		{"Amount": 1500, "Type": "Cookies"},
+		{"Amount": 5, "Name": "IceSouls", "Type": "Item"},
+		{"Amount": 8, "Name": "Souls", "Type": "Item"},
+		{"Amount": 1, "Name": "SuperLuckPotion", "Type": "Item"},
+		{"Amount": 2000, "Type": "Cookies"},
+		{"Amount": 10, "Name": "Souls", "Type": "Item"},
+		{"Amount": 1, "Name": "Corrupted", "Type": "Present"},
+		{"Amount": 2500, "Type": "Cookies"},
+		{"Amount": 2, "Name": "LuckPotion", "Type": "Item"},
+		{"Amount": 1, "Name": "ExclusivePack4", "Type": "Present"},
+		{"Amount": 8, "Name": "IceSouls", "Type": "Item"},
+		{"Amount": 1, "Name": "SuperLuckPotion", "Type": "Item"},
+		{"Amount": 10, "Name": "IceSouls", "Type": "Item"},
+		{"Amount": 3000, "Type": "Cookies"},
+		{"Amount": 15, "Name": "Souls", "Type": "Item"},
+		{"Amount": 2, "Name": "LuckPotion", "Type": "Item"},
+		{"Amount": 4000, "Type": "Cookies"},
+		{"Amount": 2, "Name": "SuperLuckPotion", "Type": "Item"},
+		{"Amount": 15, "Name": "IceSouls", "Type": "Item"},
+		{"Amount": 20, "Name": "Souls", "Type": "Item"},
+		{"Amount": 5000, "Type": "Cookies"},
+		{"Amount": 1, "Name": "ApexPresent", "Type": "Present"}
+	],
+	"daily": ["Tokens_50000", "Present_Epic_5", "Item_Souls_100", "Tokens_250000", "Present_Secret_5", "Item_SuperLuckPotion_3", "Present_ApexPresent_2"],
+	"group": {
+		"CooldownSeconds": 86400,
+		"Rewards": [
+			{
+				"Amount": 1,
+				"Color": [241, 50, 255],
+				"Gradient": "Apex",
+				"Image": "rbxassetid://16767509702",
+				"Key": "ApexPresent",
+				"Kind": "Presents",
+				"Name": "Apex Present",
+				"Weight": 1
+			},
+			{
+				"Amount": 10,
+				"Color": [157, 79, 255],
+				"Gradient": "Nightmare",
+				"Image": "rbxassetid://110858977741430",
+				"Key": "ApexPack",
+				"Kind": "Presents",
+				"Name": "Apex Packs",
+				"Weight": 15
+			},
+			{
+				"Amount": 25000,
+				"Color": [255, 202, 42],
+				"Image": "rbxassetid://16777953884",
+				"Key": "Tokens",
+				"Kind": "Currency",
+				"Name": "Coins",
+				"Weight": 50
+			},
+			{
+				"Amount": 2000,
+				"Color": [52, 214, 255],
+				"Gradient": "Epic",
+				"Image": "rbxassetid://17758801602",
+				"Key": "Souls",
+				"Kind": "Items",
+				"Name": "Souls",
+				"Weight": 34
+			}
+		]
+	}
+}

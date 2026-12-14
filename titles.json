@@ -1,0 +1,17 @@
+{
+	"Order": ["Developer", "Admin", "Owner"],
+	"Titles": {
+		"Admin": {
+			"Color": [0, 200, 255],
+			"Text": "ADMIN"
+		},
+		"Developer": {
+			"Color": [255, 10, 14],
+			"Text": "DEVELOPER"
+		},
+		"Owner": {
+			"Color": [255, 215, 0],
+			"Text": "OWNER"
+		}
+	}
+}

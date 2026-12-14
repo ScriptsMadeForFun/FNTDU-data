@@ -1,0 +1,463 @@
+{
+	"christmas": {
+		"levelXP": 160,
+		"normal": [
+			{"Amount": 5000, "Type": "Cookies"},
+			{"Amount": 1, "Name": "LuckPotion", "Type": "Item"},
+			{"Amount": 7500, "Type": "Cookies"},
+			{"Amount": 3, "Name": "IceSouls", "Type": "Item"},
+			{"Amount": 6, "Name": "IceSouls", "Type": "Item"},
+			{"Amount": 2, "Name": "LuckPotion", "Type": "Item"},
+			{"Amount": 8, "Name": "IceSouls", "Type": "Item"},
+			{"Amount": 2, "Name": "IceSouls", "Type": "Item"},
+			{"Amount": 1, "Name": "LuckPotion", "Type": "Item"},
+			{"Amount": 10000, "Type": "Cookies"},
+			{"Amount": 40, "Name": "Souls", "Type": "Item"},
+			{"Amount": 80, "Name": "Souls", "Type": "Item"},
+			{"Amount": 10000, "Type": "Cookies"},
+			{"Amount": 100, "Name": "Souls", "Type": "Item"},
+			{"Amount": 1, "Name": "SuperLuckPotion", "Type": "Item"},
+			{"Amount": 1, "Name": "SuperLuckPotion", "Type": "Item"},
+			{"Amount": 12500, "Type": "Cookies"},
+			{"Amount": 15000, "Type": "Cookies"},
+			{"Amount": 30, "Name": "Souls", "Type": "Item"},
+			{"Amount": 50, "Name": "Souls", "Type": "Item"},
+			{"Amount": 15000, "Type": "Cookies"},
+			{"Amount": 4, "Name": "IceSouls", "Type": "Item"},
+			{"Amount": 20000, "Type": "Cookies"},
+			{"Amount": 2, "Name": "LuckPotion", "Type": "Item"},
+			{"Amount": 5, "Name": "IceSouls", "Type": "Item"},
+			{"Amount": 1, "Name": "LuckPotion", "Type": "Item"},
+			{"Amount": 60, "Name": "Souls", "Type": "Item"},
+			{"Amount": 25000, "Type": "Cookies"},
+			{"Amount": 30000, "Type": "Cookies"},
+			{"Amount": 8, "Name": "Corrupted", "Type": "Present"}
+		],
+		"premium": [
+			{"Amount": 1, "Name": "Frost Queen Ballora", "Type": "Tower"},
+			{"Amount": 15000, "Type": "Cookies"},
+			{"Amount": 6, "Name": "IceSouls", "Type": "Item"},
+			{"Amount": 120, "Name": "Souls", "Type": "Item"},
+			{"Amount": 1, "Name": "SuperLuckPotion", "Type": "Item"},
+			{"Amount": 5, "Name": "IceSouls", "Type": "Item"},
+			{"Amount": 20000, "Type": "Cookies"},
+			{"Amount": 20000, "Type": "Cookies"},
+			{"Amount": 3, "Name": "LuckPotion", "Type": "Item"},
+			{"Amount": 2, "Name": "SuperLuckPotion", "Type": "Item"},
+			{"Amount": 20000, "Type": "Cookies"},
+			{"Amount": 20000, "Type": "Cookies"},
+			{"Amount": 150, "Name": "Souls", "Type": "Item"},
+			{"Amount": 20000, "Type": "Cookies"},
+			{"Amount": 100, "Name": "Souls", "Type": "Item"},
+			{"Amount": 25000, "Type": "Cookies"},
+			{"Amount": 80, "Name": "Souls", "Type": "Item"},
+			{"Amount": 1, "Name": "SuperLuckPotion", "Type": "Item"},
+			{"Amount": 2, "Name": "LuckPotion", "Type": "Item"},
+			{"Amount": 8, "Name": "IceSouls", "Type": "Item"},
+			{"Amount": 10, "Name": "IceSouls", "Type": "Item"},
+			{"Amount": 2, "Name": "SuperLuckPotion", "Type": "Item"},
+			{"Amount": 12, "Name": "IceSouls", "Type": "Item"},
+			{"Amount": 30000, "Type": "Cookies"},
+			{"Amount": 35000, "Type": "Cookies"},
+			{"Amount": 40000, "Type": "Cookies"},
+			{"Amount": 8, "Name": "IceSouls", "Type": "Item"},
+			{"Amount": 50000, "Type": "Cookies"},
+			{"Amount": 100, "Name": "Souls", "Type": "Item"},
+			{"Amount": 8, "Name": "Corrupted", "Type": "Present"}
+		]
+	},
+	"military": [
+		{
+			"Requirement": 10,
+			"Reward": {
+				"Normal": ["Present_Military_1"]
+			}
+		},
+		{
+			"Requirement": 20,
+			"Reward": {
+				"Normal": ["Item_Souls_3"]
+			}
+		},
+		{
+			"Requirement": 25,
+			"Reward": {
+				"Normal": ["Present_Military_1"]
+			}
+		},
+		{
+			"Requirement": 30,
+			"Reward": {
+				"Normal": ["Tokens_400"]
+			}
+		},
+		{
+			"Requirement": 35,
+			"Reward": {
+				"Normal": ["Tower_Cupcake Tank"]
+			}
+		},
+		{
+			"Requirement": 40,
+			"Reward": {
+				"Normal": ["Item_Souls_3"]
+			}
+		},
+		{
+			"Requirement": 45,
+			"Reward": {
+				"Normal": ["Present_Military_1"]
+			}
+		},
+		{
+			"Requirement": 50,
+			"Reward": {
+				"Normal": ["Item_EpicRemnant_1"]
+			}
+		},
+		{
+			"Requirement": 55,
+			"Reward": {
+				"Normal": ["Present_Military_1"]
+			}
+		},
+		{
+			"Requirement": 60,
+			"Reward": {
+				"Normal": ["Tokens_500"]
+			}
+		},
+		{
+			"Requirement": 65,
+			"Reward": {
+				"Normal": ["Present_Military_1"]
+			}
+		},
+		{
+			"Requirement": 70,
+			"Reward": {
+				"Normal": ["Item_Souls_5"]
+			}
+		},
+		{
+			"Requirement": 75,
+			"Reward": {
+				"Normal": ["Present_Military_1"]
+			}
+		},
+		{
+			"Requirement": 80,
+			"Reward": {
+				"Normal": ["Tokens_500"]
+			}
+		},
+		{
+			"Requirement": 85,
+			"Reward": {
+				"Normal": ["Present_Military_1"]
+			}
+		},
+		{
+			"Requirement": 90,
+			"Reward": {
+				"Normal": ["Item_Souls_7"]
+			}
+		},
+		{
+			"Requirement": 95,
+			"Reward": {
+				"Normal": ["Present_Military_1"]
+			}
+		},
+		{
+			"Requirement": 100,
+			"Reward": {
+				"Normal": ["Tokens_600"]
+			}
+		},
+		{
+			"Requirement": 104,
+			"Reward": {
+				"Normal": ["Present_Military_1"]
+			}
+		},
+		{
+			"Requirement": 108,
+			"Reward": {
+				"Normal": ["Item_Souls_7"]
+			}
+		},
+		{
+			"Requirement": 112,
+			"Reward": {
+				"Normal": ["Present_Military_1"]
+			}
+		},
+		{
+			"Requirement": 116,
+			"Reward": {
+				"Normal": ["Tokens_600"]
+			}
+		},
+		{
+			"Requirement": 120,
+			"Reward": {
+				"Normal": ["Present_Military_1"]
+			}
+		},
+		{
+			"Requirement": 124,
+			"Reward": {
+				"Normal": ["Item_Souls_9"]
+			}
+		},
+		{
+			"Requirement": 128,
+			"Reward": {
+				"Normal": ["Present_Military_1"]
+			}
+		},
+		{
+			"Requirement": 132,
+			"Reward": {
+				"Normal": ["Tokens_700"]
+			}
+		},
+		{
+			"Requirement": 136,
+			"Reward": {
+				"Normal": ["Present_Military_1"]
+			}
+		},
+		{
+			"Requirement": 140,
+			"Reward": {
+				"Normal": ["Item_Souls_9"]
+			}
+		},
+		{
+			"Requirement": 150,
+			"Reward": {
+				"Normal": ["Present_Military_1"]
+			}
+		},
+		{
+			"Requirement": 150,
+			"Reward": {
+				"Normal": ["Tower_Rocketeer Mangle"]
+			}
+		}
+	],
+	"season": [
+		{
+			"Requirement": 10,
+			"Reward": {
+				"Normal": ["Tokens_5000"],
+				"Premium": ["Tower_Spring Bonnie"]
+			}
+		},
+		{
+			"Requirement": 20,
+			"Reward": {
+				"Normal": ["Item_Souls_10"],
+				"Premium": ["Tokens_15000"]
+			}
+		},
+		{
+			"Requirement": 30,
+			"Reward": {
+				"Normal": ["Present_ApexPack_1"],
+				"Premium": ["Item_Souls_25"]
+			}
+		},
+		{
+			"Requirement": 40,
+			"Reward": {
+				"Normal": ["Tokens_7500"],
+				"Premium": ["Present_Corrupted_2"]
+			}
+		},
+		{
+			"Requirement": 50,
+			"Reward": {
+				"Normal": ["Item_RareRemnant_3"],
+				"Premium": ["Item_EpicRemnant_3"]
+			}
+		},
+		{
+			"Requirement": 60,
+			"Reward": {
+				"Normal": ["Item_Souls_10"],
+				"Premium": ["Tokens_20000"]
+			}
+		},
+		{
+			"Requirement": 70,
+			"Reward": {
+				"Normal": ["Present_ApexPack_1"],
+				"Premium": ["Present_Corrupted_3"]
+			}
+		},
+		{
+			"Requirement": 80,
+			"Reward": {
+				"Normal": ["Tokens_10000"],
+				"Premium": ["Tower_Haunted Golden Freddy"]
+			}
+		},
+		{
+			"Requirement": 90,
+			"Reward": {
+				"Normal": ["Item_Souls_15"],
+				"Premium": ["Tokens_25000"]
+			}
+		},
+		{
+			"Requirement": 100,
+			"Reward": {
+				"Normal": ["Present_PandorasBox_3"],
+				"Premium": ["Present_PandorasBox_8"]
+			}
+		},
+		{
+			"Requirement": 110,
+			"Reward": {
+				"Normal": ["Tokens_12500"],
+				"Premium": ["Item_Souls_30"]
+			}
+		},
+		{
+			"Requirement": 120,
+			"Reward": {
+				"Normal": ["Item_EpicRemnant_2"],
+				"Premium": ["Present_Corrupted_4"]
+			}
+		},
+		{
+			"Requirement": 130,
+			"Reward": {
+				"Normal": ["Item_Souls_15"],
+				"Premium": ["Tokens_30000"]
+			}
+		},
+		{
+			"Requirement": 140,
+			"Reward": {
+				"Normal": ["Present_Corrupted_1"],
+				"Premium": ["Item_MythicRemnant_3"]
+			}
+		},
+		{
+			"Requirement": 150,
+			"Reward": {
+				"Normal": ["Present_ApexPack_2"],
+				"Premium": ["Present_PandorasBox_10"]
+			}
+		},
+		{
+			"Requirement": 160,
+			"Reward": {
+				"Normal": ["Item_Souls_20"],
+				"Premium": ["Tokens_35000"]
+			}
+		},
+		{
+			"Requirement": 170,
+			"Reward": {
+				"Normal": ["Tokens_17500"],
+				"Premium": ["Item_SecretRemnant_2"]
+			}
+		},
+		{
+			"Requirement": 180,
+			"Reward": {
+				"Normal": ["Present_ApexPack_2"],
+				"Premium": ["Present_Corrupted_5"]
+			}
+		},
+		{
+			"Requirement": 190,
+			"Reward": {
+				"Normal": ["Item_MythicRemnant_1"],
+				"Premium": ["Item_Souls_40"]
+			}
+		},
+		{
+			"Requirement": 200,
+			"Reward": {
+				"Normal": ["Tokens_20000"],
+				"Premium": ["Tower_Jester Puppet"]
+			}
+		},
+		{
+			"Requirement": 210,
+			"Reward": {
+				"Normal": ["Item_Souls_20"],
+				"Premium": ["Item_SecretRemnant_3"]
+			}
+		},
+		{
+			"Requirement": 220,
+			"Reward": {
+				"Normal": ["Present_PandorasBox_3"],
+				"Premium": ["Present_PandorasBox_12"]
+			}
+		},
+		{
+			"Requirement": 230,
+			"Reward": {
+				"Normal": ["Tokens_25000"],
+				"Premium": ["Item_Souls_50"]
+			}
+		},
+		{
+			"Requirement": 240,
+			"Reward": {
+				"Normal": ["Item_SecretRemnant_1"],
+				"Premium": ["Tokens_75000"]
+			}
+		},
+		{
+			"Requirement": 250,
+			"Reward": {
+				"Normal": ["Present_Corrupted_2"],
+				"Premium": ["Present_Corrupted_6"]
+			}
+		},
+		{
+			"Requirement": 260,
+			"Reward": {
+				"Normal": ["Tokens_30000"],
+				"Premium": ["Item_MythicRemnant_5"]
+			}
+		},
+		{
+			"Requirement": 270,
+			"Reward": {
+				"Normal": ["Item_Souls_30"],
+				"Premium": ["Tokens_100000"]
+			}
+		},
+		{
+			"Requirement": 280,
+			"Reward": {
+				"Normal": ["Present_PandorasBox_5"],
+				"Premium": ["Present_PandorasBox_15"]
+			}
+		},
+		{
+			"Requirement": 290,
+			"Reward": {
+				"Normal": ["Present_ApexPresent_1"],
+				"Premium": ["Present_ApexPresent_2"]
+			}
+		},
+		{
+			"Requirement": 300,
+			"Reward": {
+				"Normal": ["Tower_Blighted Foxy"],
+				"Premium": ["Tower_Soulmate Puppet"]
+			}
+		}
+	]
+}

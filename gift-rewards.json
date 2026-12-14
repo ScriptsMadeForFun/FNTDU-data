@@ -1,0 +1,14 @@
+[
+	{"Reward": "Tokens_25000", "Time": 300},
+	{"Reward": "Present_Epic_3", "Time": 600},
+	{"Reward": "Item_Souls_50", "Time": 900},
+	{"Reward": "Tokens_75000", "Time": 1200},
+	{"Reward": "Present_Mythic_3", "Time": 1500},
+	{"Reward": "Item_LuckPotion_2", "Time": 1800},
+	{"Reward": "Tokens_200000", "Time": 2700},
+	{"Reward": "Present_Secret_3", "Time": 3600},
+	{"Reward": "Item_Souls_150", "Time": 4500},
+	{"Reward": "Tokens_500000", "Time": 5400},
+	{"Reward": "Present_PandorasBox_10", "Time": 6300},
+	{"Reward": "Present_ApexPresent_1", "Time": 7200}
+]

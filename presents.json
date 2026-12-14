@@ -1,0 +1,782 @@
+{
+	"otherChances": {
+		"Apex": {"Astral Bonnie": 1, "Toxic Springtrap": 1},
+		"Nightmare": {"Bounded Shadow": 1, "Marionette's Puppeteer": 1},
+		"Ultimate": {"Teal Old Man Consequences": 1}
+	},
+	"presents": {
+		"AFKPresent": {
+			"Chances": {"Carnie": 0.1, "Coffee": 0.01, "Minireenas": 99.9},
+			"Image": "rbxassetid://134737656774302",
+			"Name": "AFK Present",
+			"Rarity": "Secret"
+		},
+		"Abyssal": {
+			"Chances": {"Abyssal Foxy": 1},
+			"Image": "rbxassetid://18578240288",
+			"Rarity": "Nightmare"
+		},
+		"AlienHelpy": {
+			"Chances": {"Alien Helpy": 1},
+			"Image": "rbxassetid://71876950263322",
+			"Name": "Alien Helpy Present",
+			"Rarity": "Secret"
+		},
+		"America": {
+			"Chances": {"Patriot Freddy": 1},
+			"Image": "rbxassetid://18326244804",
+			"Rarity": "Secret"
+		},
+		"Animdude": {
+			"Chances": {"Scott": 1},
+			"Image": "rbxassetid://18856710840",
+			"Name": "Scott",
+			"Rarity": "Secret"
+		},
+		"ApexPack": {
+			"Chances": {
+				"Astral Bonnie": 0.33333333333333,
+				"BearJaw": 0.1,
+				"Chica": 32.95,
+				"Foxy": 16.5,
+				"Freddy": 32.95,
+				"Old Man Consequences": 0.33333333333333,
+				"Toxic Springtrap": 0.33333333333333,
+				"Toy Freddy": 16.5
+			},
+			"Hidden": {"BearJaw": true},
+			"Image": "rbxassetid://110858977741430",
+			"Name": "Apex Pack",
+			"Rarity": "Nightmare"
+		},
+		"ApexPresent": {
+			"Chances": {
+				"Astral Bonnie": 20,
+				"Gravelord Foxy": 15,
+				"Neo Titan Freddy": 10,
+				"Oceanic Ballora": 14,
+				"Old Man Consequences": 20,
+				"Teal Old Man Consequences": 1,
+				"Toxic Springtrap": 20
+			},
+			"Image": "rbxassetid://16767509702",
+			"Name": "Apex Present",
+			"Rarity": "Apex"
+		},
+		"Bear5Present": {
+			"Chances": {"Bear5": 1},
+			"Image": "rbxassetid://140567929876707",
+			"Name": "Bear5 Present",
+			"Rarity": "Nightmare"
+		},
+		"BirthdayPresent": {
+			"Chances": {"Dessert Funtime Foxy": 29, "Hot Air Balloon Boy": 1, "Partytime Freddy": 70},
+			"Image": "rbxassetid://124114189331771",
+			"Name": "Birthday Present",
+			"Rarity": "Secret"
+		},
+		"BlightedEndoFoxy": {
+			"Chances": {"Blighted Foxy": 1},
+			"Image": "rbxassetid://110950222082669",
+			"Name": "Blighted Foxy Present",
+			"Rarity": "Nightmare"
+		},
+		"BlightedPresent": {
+			"Chances": {"Blighted Endo Bonnie": 0.1, "Coffee": 0.01, "Glitched CupCake": 99.89},
+			"Image": "rbxassetid://99697344298173",
+			"Name": "Blighted Present",
+			"Rarity": "Secret"
+		},
+		"BonnetPresent": {
+			"Chances": {"Bonnet": 1},
+			"Image": "",
+			"Name": "Bonnet Present",
+			"Rarity": "Epic"
+		},
+		"BoomboxFoxyPresent": {
+			"Chances": {"Boombox Foxy": 1},
+			"Image": "rbxassetid://98505644179634",
+			"Name": "Boombox Foxy Present",
+			"Rarity": "Secret"
+		},
+		"BouncerPresent": {
+			"Chances": {"Bouncer": 1},
+			"Image": "rbxassetid://70432876237333",
+			"Name": "Bouncer Present",
+			"Rarity": "Nightmare"
+		},
+		"BountyMangle": {
+			"Chances": {"Bounty Mangle": 1},
+			"Image": "rbxassetid://99595285198431",
+			"Name": "Bounty Mangle Present",
+			"Rarity": "Nightmare"
+		},
+		"BucketBob": {
+			"Chances": {"Bucket Bob": 1},
+			"Image": "rbxassetid://130583501354904",
+			"Name": "Bucket Bob Present",
+			"Rarity": "Secret"
+		},
+		"Christmas1": {
+			"Chances": {"Frost Plushtrap": 90, "Old Man Krampus": 0.5, "Winter Soldier Bonnie": 9.5},
+			"Image": "rbxassetid://110175832425865",
+			"Name": "Christmas Present 1",
+			"Rarity": "Secret"
+		},
+		"ClanSeason1": {
+			"Chances": {"Baker Toy Chica": 99.5, "Blighted Endo Freddy": 0.5},
+			"Image": "rbxassetid://18149057321",
+			"Rarity": "Secret"
+		},
+		"ClanSeason2": {
+			"Chances": {"Endo 03": 99.5, "Phantom Mangle": 0.5},
+			"Image": "rbxassetid://18364457279",
+			"Rarity": "Secret"
+		},
+		"ClanSeason3": {
+			"Chances": {"Nightmare Cupcake": 99.5, "Nightmare Mangle": 0.5},
+			"Image": "rbxassetid://18984337483",
+			"Rarity": "Secret"
+		},
+		"ClanSeason4": {
+			"Chances": {"Bonnet": 99.5, "Endo 05": 0.5},
+			"Image": "rbxassetid://109139870709498",
+			"Name": "Clan Season 4",
+			"Rarity": "Secret"
+		},
+		"ClanSeason5": {
+			"Chances": {"Number 1 Crate": 99.5, "Scraptrap": 0.5},
+			"Image": "rbxassetid://92744320388585",
+			"Name": "Clan Present",
+			"Rarity": "Secret"
+		},
+		"ClanSeason9": {
+			"Chances": {"Bidybab": 99.5, "The Blob": 0.5},
+			"Image": "rbxassetid://108949035201820",
+			"Name": "Clan Season 9 Present",
+			"Rarity": "Secret"
+		},
+		"ClowntrapPresent": {
+			"Chances": {"Clowntrap": 1},
+			"Image": "rbxassetid://74791087879392",
+			"Name": "Clowntrap Present",
+			"Rarity": "Secret"
+		},
+		"CommandoEndo": {
+			"Chances": {"Commando Endo": 1},
+			"Image": "rbxassetid://18675946836",
+			"Rarity": "Secret"
+		},
+		"Corrupted": {
+			"Chances": {"ITS ME": 99.5, "Old Man Consequences": 0.5},
+			"Image": "rbxassetid://101695651387234",
+			"Rarity": "Nightmare"
+		},
+		"CryingChild": {
+			"Chances": {"The Crying Child": 1},
+			"Image": "rbxassetid://18938069905",
+			"Rarity": "Secret"
+		},
+		"CryingSoul": {
+			"Chances": {"Crying Soul": 1},
+			"Image": "rbxassetid://122269707590959",
+			"Name": "Crying Soul Present",
+			"Rarity": "Secret"
+		},
+		"DeeDee": {
+			"Chances": {"Dee Dee": 1},
+			"Image": "rbxassetid://101731701792962",
+			"Name": "Dee Dee Present",
+			"Rarity": "Nightmare"
+		},
+		"DinoPalsPresent": {
+			"Chances": {"Dino Pals": 1},
+			"Image": "rbxassetid://88177079904607",
+			"Name": "Dino Pals Present",
+			"Rarity": "Secret"
+		},
+		"DreadPirateFoxy": {
+			"Chances": {"Dread Pirate Foxy": 1},
+			"Image": "rbxassetid://89007663715435",
+			"Name": "Dread Pirate Foxy Present",
+			"Rarity": "Nightmare"
+		},
+		"DuelistPuppet": {
+			"Chances": {"Duelist Puppet": 1},
+			"Image": "rbxassetid://126220768406413",
+			"Name": "Duelist Puppet Present",
+			"Rarity": "Nightmare"
+		},
+		"EasterFreddles": {
+			"Chances": {"Easter Freddles": 1},
+			"Image": "rbxassetid://95647858565006",
+			"Name": "Easter Freddles Present",
+			"Rarity": "Nightmare"
+		},
+		"ElizabethPresent": {
+			"Chances": {"Elizabeth": 1},
+			"Image": "rbxassetid://83404737499964",
+			"Rarity": "Secret"
+		},
+		"Endless1": {
+			"Chances": {"Goliath Endo Freddy": 0.1, "Party Chica": 99.9},
+			"Image": "rbxassetid://132214758486127",
+			"Name": "Endless Present 1",
+			"Rarity": "Nightmare"
+		},
+		"Endo": {
+			"Chances": {"Endo": 1},
+			"Image": "rbxassetid://17866932531",
+			"Rarity": "Secret"
+		},
+		"Epic": {
+			"Chances": {"FazCade": 1, "Toy Bonnie": 1, "Toy Chica": 1},
+			"Image": "rbxassetid://16767201699",
+			"Rarity": "Epic"
+		},
+		"ExclusivePack1": {
+			"Chances": {"Withered Bonnie": 0.5, "Withered Chica": 60, "Withered Foxy": 35, "Withered Freddy": 4.5},
+			"Image": "rbxassetid://16767302117",
+			"Name": "Exclusive Present 1",
+			"Rarity": "Secret"
+		},
+		"ExclusivePack2": {
+			"Chances": {"Amalgam": 35, "Phantom Balloon Boy": 0.25, "Phantom Foxy": 60, "Phantom Gold Freddy": 4.75},
+			"Image": "rbxassetid://18364454083",
+			"Name": "Phantom Present",
+			"Rarity": "Secret"
+		},
+		"ExclusivePack3": {
+			"Chances": {"Nightmare Bonnie": 0.25, "Nightmare Chica": 35, "Nightmare Foxy": 4.75, "Nightmare Freddy": 60},
+			"Image": "rbxassetid://18984339806",
+			"Name": "Exclusive Pack 3",
+			"Rarity": "Secret"
+		},
+		"ExclusivePack4": {
+			"Chances": {"Ballora": 5, "Circus Baby": 0.25, "Funtime Foxy": 60, "Funtime Freddy": 35},
+			"Image": "rbxassetid://136967001794459",
+			"Name": "Exclusive Pack 4",
+			"Rarity": "Secret"
+		},
+		"ExclusivePack5": {
+			"Chances": {"Rockstar Bonnie": 5, "Rockstar Chica": 35, "Rockstar Foxy": 0.25, "Rockstar Freddy": 60},
+			"Image": "rbxassetid://71315568358486",
+			"Name": "Exclusive Pack 5",
+			"Rarity": "Secret"
+		},
+		"ExclusivePack6": {
+			"Chances": {"Glamrock Chica": 35, "Glamrock Freddy": 60, "Montgomery Gator": 0.1, "Roxanne Wolf": 4.9},
+			"Image": "rbxassetid://80032686631180",
+			"Name": "Exclusive Pack 6",
+			"Rarity": "Secret"
+		},
+		"ExclusivePack7": {
+			"Chances": {"Eclipse": 19.99, "Nightmare Bot": 80, "The Mimic": 0.01},
+			"Image": "rbxassetid://94927886242879",
+			"Name": "Exclusive Pack 7",
+			"Rarity": "Secret"
+		},
+		"ExclusivePack8": {
+			"Chances": {"Nedd Bear": 19.99, "Orville": 0.01, "Pig Patch": 80},
+			"Image": "rbxassetid://90888370755091",
+			"Name": "Exclusive Pack 8",
+			"Rarity": "Secret"
+		},
+		"ExclusivePack9": {
+			"Chances": {"Gregory": 19.99, "Tiger Rock": 0.01, "Vanessa": 80},
+			"Image": "rbxassetid://134207151613728",
+			"Name": "Exclusive Present 9",
+			"Rarity": "Secret"
+		},
+		"FanPresent": {
+			"Chances": {"Fan": 1},
+			"Image": "rbxassetid://129462340602127",
+			"Name": "Fan Present",
+			"Rarity": "Secret"
+		},
+		"FetchPresent": {
+			"Chances": {"Fetch": 1},
+			"Image": "rbxassetid://92531171939609",
+			"Name": "Fetch Present",
+			"Rarity": "Secret"
+		},
+		"FlameEmpress": {
+			"Chances": {"Flame Empress Chica": 1},
+			"Image": "",
+			"Name": "Flame Empress",
+			"Rarity": "Nightmare"
+		},
+		"FlamingSpringtrap": {
+			"Chances": {"Flaming Springtrap": 1},
+			"Image": "rbxassetid://138963791371102",
+			"Name": "Flaming Springtrap Present",
+			"Rarity": "Nightmare"
+		},
+		"ForgeWitheredBonnie": {
+			"Chances": {"Forge Withered Bonnie": 1},
+			"Image": "rbxassetid://116801540188768",
+			"Name": "Forge Withered Bonnie Present",
+			"Rarity": "Nightmare"
+		},
+		"FreddlePack": {
+			"Chances": {"Freddle": 1},
+			"Image": "rbxassetid://18984243290",
+			"Rarity": "Secret"
+		},
+		"FreddyFrostbear": {
+			"Chances": {"Freddy Frostbear": 1},
+			"Image": "rbxassetid://106324581818562",
+			"Name": "Freddy Frostbear Present",
+			"Rarity": "Secret"
+		},
+		"FuntimeChicaPresent": {
+			"Chances": {"Funtime Chica": 1},
+			"Image": "rbxassetid://131652336800213",
+			"Name": "Funtime Chica Present",
+			"Rarity": "Nightmare"
+		},
+		"GaiaPresent": {
+			"Chances": {"Forest Nymph Bonnie": 99.85, "Gaia Chica": 0.15},
+			"Image": "rbxassetid://71167243490567",
+			"Name": "Gaia Present",
+			"Rarity": "Nightmare"
+		},
+		"GlamrockBonnie": {
+			"Chances": {"Glamrock Bonnie": 1},
+			"Image": "rbxassetid://120502639756880",
+			"Name": "Glamrock Bonnie Present",
+			"Rarity": "Nightmare"
+		},
+		"GlamrockEndo": {
+			"Chances": {"Glamrock Endo": 1},
+			"Image": "rbxassetid://137537985329615",
+			"Name": "Glamrock Endo Present",
+			"Rarity": "Secret"
+		},
+		"Glitched": {
+			"Chances": {"Glitched CupCake": 99.9, "Glitched Puppeteer": 0.1},
+			"Image": "rbxassetid://18850580433",
+			"Rarity": "Secret"
+		},
+		"Golden": {
+			"Chances": {"Withered Golden Freddy": 1},
+			"Image": "rbxassetid://16781506061",
+			"Rarity": "Nightmare"
+		},
+		"Greek1": {
+			"Chances": {"Apollo's Sun": 0.1, "Archer Fredeus": 45, "Ares Endoxus": 1, "Foxseidon": 4, "Gaia Chica": 0.01, "Hermes Puppeteer": 60},
+			"Image": "rbxassetid://118808655945900",
+			"Name": "Olympus Present",
+			"Rarity": "Secret"
+		},
+		"GrimmFoxyPresent": {
+			"Chances": {"Grimm Foxy": 1},
+			"Image": "rbxassetid://74412599168837",
+			"Name": "Grimm Foxy Present",
+			"Rarity": "Secret"
+		},
+		"HappyFrog": {
+			"Chances": {"Happy Frog": 1},
+			"Image": "rbxassetid://117715015067615",
+			"Name": "Happy Frog Present",
+			"Rarity": "Secret"
+		},
+		"HydraMangle": {
+			"Chances": {"Hydra Mangle": 1},
+			"Image": "rbxassetid://129962017945177",
+			"Name": "Hydra Mangle",
+			"Rarity": "Secret"
+		},
+		"ITPSBPresent": {
+			"Chances": {"ITP Springbonnie": 1},
+			"Image": "rbxassetid://139287696450360",
+			"Name": "Into The Pit Springbonnie Present",
+			"Rarity": "Nightmare"
+		},
+		"IcetrapPresent": {
+			"Chances": {"Icetrap": 1},
+			"Image": "rbxassetid://120869165126413",
+			"Name": "Icetrap Present",
+			"Rarity": "Nightmare"
+		},
+		"JJPresent": {
+			"Chances": {"JJ": 1},
+			"Image": "rbxassetid://104594546215237",
+			"Name": "JJ Present",
+			"Rarity": "Secret"
+		},
+		"JackiePresent": {
+			"Chances": {"Jackie": 1},
+			"Image": "rbxassetid://83972113865217",
+			"Name": "Jackie Present",
+			"Rarity": "Nightmare"
+		},
+		"JackpotFreddy": {
+			"Chances": {"Jackpot Freddy": 1},
+			"Image": "rbxassetid://118764393092118",
+			"Name": "Jackpot Freddy Present",
+			"Rarity": "Secret"
+		},
+		"LeBronniePresent": {
+			"Chances": {"LeBronnie": 1},
+			"Image": "rbxassetid://87882955827793",
+			"Name": "LeBronnie Present",
+			"Rarity": "Nightmare"
+		},
+		"LolbitPresent": {
+			"Chances": {"Lolbit": 1},
+			"Image": "rbxassetid://73732824407153",
+			"Name": "Lolbit Present",
+			"Rarity": "Nightmare"
+		},
+		"MafiaPresent": {
+			"Chances": {"Fazbear Mafia": 1},
+			"Image": "rbxassetid://116885247456345",
+			"Name": "Mafia Present",
+			"Rarity": "Secret"
+		},
+		"MechanicAfton": {
+			"Chances": {"Mechanic Afton": 1},
+			"Image": "rbxassetid://114873860779597",
+			"Name": "Mechanic Afton Present",
+			"Rarity": "Secret"
+		},
+		"Military": {
+			"Chances": {"Artillery Puppet": 34.7, "Enforcer Bonnie": 0.25, "Major Freddy": 60, "Mercenary Foxy": 5, "Valkyrie Chica": 0.05},
+			"Image": "rbxassetid://18675827803",
+			"Rarity": "Secret"
+		},
+		"MoondropPresent": {
+			"Chances": {"Moondrop": 1},
+			"Image": "rbxassetid://131152838962837",
+			"Name": "Moondrop Present",
+			"Rarity": "Nightmare"
+		},
+		"MrCanDo": {
+			"Chances": {"Mr Can Do": 1},
+			"Image": "rbxassetid://109784096726578",
+			"Name": "Mr Can Do",
+			"Rarity": "Secret"
+		},
+		"Mythic": {
+			"Chances": {"Balloon Boy": 1, "Bonnie": 1, "Golden Freddy": 1},
+			"Image": "rbxassetid://16767255332",
+			"Rarity": "Mythic"
+		},
+		"NightgaurdAftonPresent": {
+			"Chances": {"Nightguard Afton": 1},
+			"Image": "rbxassetid://119842859395693",
+			"Name": "Nightgaurd Afton Present",
+			"Rarity": "Secret"
+		},
+		"NightmareFredbear": {
+			"Chances": {"Nightmare Fredbear": 1},
+			"Image": "rbxassetid://18984335254",
+			"Rarity": "Nightmare"
+		},
+		"OverlordScott": {
+			"Chances": {"Overlord Scott": 1},
+			"Image": "rbxassetid://139610375043641",
+			"Name": "Overlord Scott Present",
+			"Rarity": "Nightmare"
+		},
+		"PVPPresent1": {
+			"Chances": {"Dark Knight Puppet": 0.1, "Gladiator Foxy": 99.9},
+			"Image": "rbxassetid://116551236342401",
+			"Name": "PVP Present 1",
+			"Rarity": "Nightmare"
+		},
+		"PVPPresent2": {
+			"Chances": {"Gladiator Foxy": 99.9, "Jester Puppet": 0.1},
+			"Image": "rbxassetid://111587397541166",
+			"Name": "PVP Present 2",
+			"Rarity": "Secret"
+		},
+		"PaleontologistPresent": {
+			"Chances": {"Paleontologist Springbonnie": 1},
+			"Image": "rbxassetid://80507251053313",
+			"Name": "Paleontologist Springbonnie Present",
+			"Rarity": "Nightmare"
+		},
+		"PandorasBox": {
+			"Chances": {
+				"Astral Bonnie": 0.002,
+				"Augmented Endo": 3,
+				"Balloon Boy": 3,
+				"Bonnie": 3,
+				"Bounded Shadow": 0.05,
+				"Chica": 3,
+				"Coffee": 0.0001,
+				"Dark Knight Puppet": 0.002,
+				"FazCade": 3,
+				"Foxy": 3,
+				"Freddy": 3,
+				"Gladiator Foxy": 3,
+				"Glitched CupCake": 3,
+				"Golden Freddy": 3,
+				"Goliath Endo Freddy": 0.05,
+				"ITS ME": 0.25,
+				"Jester Puppet": 0.002,
+				"Juggernaut Bonnie": 0.05,
+				"Mangle": 3,
+				"Marionette's Puppeteer": 0.05,
+				"Nightmare Balloon Boy": 3,
+				"Old Man Consequences": 0.002,
+				"Party Chica": 3,
+				"Phantom Chica": 3,
+				"Shadow Freddy": 3,
+				"Sniper Cupcake": 3,
+				"Sparky": 1e-05,
+				"Toxic Springtrap": 0.002,
+				"Toy Bonnie": 3,
+				"Toy Chica": 3,
+				"Toy Freddy": 3
+			},
+			"Image": "rbxassetid://131387964882990",
+			"Name": "Pandora's Box",
+			"Rarity": "Secret"
+		},
+		"PhantomFreddy": {
+			"Chances": {"Phantom Freddy": 1},
+			"Image": "rbxassetid://18470849311",
+			"Name": "Phantom Freddy",
+			"Rarity": "Secret"
+		},
+		"PhoneGuy": {
+			"Chances": {"Phone Guy": 1},
+			"Image": "rbxassetid://79052310278623",
+			"Name": "Phone Guy Present",
+			"Rarity": "Secret"
+		},
+		"Pirate": {
+			"Chances": {"Pirate Withered Foxy": 1},
+			"Image": "rbxassetid://17851327972",
+			"Rarity": "Secret"
+		},
+		"PiratePresent": {
+			"Chances": {"Buccaneer Foxy": 99.9, "Galleon Foxy": 0.1},
+			"Image": "rbxassetid://88708366071578",
+			"Name": "Pirate Present",
+			"Rarity": "Secret"
+		},
+		"PlushtrapPresent": {
+			"Chances": {"Plushtrap": 1},
+			"Image": "rbxassetid://134949380135685",
+			"Name": "Plushtrap Present",
+			"Rarity": "Secret"
+		},
+		"PopstarChica": {
+			"Chances": {"Popstar Chica": 1},
+			"Image": "rbxassetid://118770964708577",
+			"Name": "Popstar Chica Present",
+			"Rarity": "Nightmare"
+		},
+		"Prehistoric1": {
+			"Chances": {"Chicasaurus Rex": 0.1, "Dino Dreadbear": 1, "Dino Plane Boy": 13.9, "Fossilized Puppet": 0.01, "Molten Foxy": 35, "Sabertooth Foxy": 50},
+			"Image": "rbxassetid://87223698356511",
+			"Name": "Prehistoric Present",
+			"Rarity": "Secret"
+		},
+		"PrototypeGFPresent": {
+			"Chances": {"Prototype Glamrock Freddy": 1},
+			"Image": "rbxassetid://109478684175133",
+			"Name": "Prototype Glamrock Freddy Present",
+			"Rarity": "Secret"
+		},
+		"Puppet": {
+			"Chances": {"Puppet": 1},
+			"Image": "rbxassetid://17866795652",
+			"Rarity": "Secret"
+		},
+		"PurpleGuy": {
+			"Chances": {"Purple Guy": 1},
+			"Image": "rbxassetid://77655841276380",
+			"Name": "Purple Guy",
+			"Rarity": "Secret"
+		},
+		"Rad": {
+			"Chances": {"Rad Freddy": 1},
+			"Image": "rbxassetid://18256204578",
+			"Rarity": "Secret"
+		},
+		"Rare": {
+			"Chances": {"Foxy": 1, "Sniper Cupcake": 1, "Toy Freddy": 1},
+			"Image": "rbxassetid://16767178920",
+			"Rarity": "Rare"
+		},
+		"RaveDemonBonnie": {
+			"Chances": {"Rave Demon Bonnie": 1},
+			"Image": "rbxassetid://94737908206763",
+			"Name": "Rave Demon Bonnie Pack",
+			"Rarity": "Secret"
+		},
+		"RingmasterFoxy": {
+			"Chances": {"Ringmaster Foxy": 1},
+			"Image": "rbxassetid://71261018928415",
+			"Name": "Ringmaster Foxy Present",
+			"Rarity": "Nightmare"
+		},
+		"SSOrvillePresent": {
+			"Chances": {"Star Spangled Orville": 1},
+			"Image": "rbxassetid://89150087660244",
+			"Name": "Star Sprangled Orville Present",
+			"Rarity": "Nightmare"
+		},
+		"ScarecrowFoxyPresent": {
+			"Chances": {"Scarecrow Foxy": 1},
+			"Image": "rbxassetid://125180390639507",
+			"Name": "Scarecrow Foxy Present",
+			"Rarity": "Nightmare"
+		},
+		"ScrapBaby": {
+			"Chances": {"Scrap Baby": 1},
+			"Image": "rbxassetid://70554421086193 ",
+			"Name": "Scrap Baby Present",
+			"Rarity": "Nightmare"
+		},
+		"Secret": {
+			"Chances": {"Mangle": 1, "Phantom Chica": 1, "Shadow Freddy": 1},
+			"Image": "rbxassetid://16767097723",
+			"Rarity": "Secret"
+		},
+		"SentinelBonnie": {
+			"Chances": {"Sentinel Bonnie": 1},
+			"Image": "rbxassetid://18364460981",
+			"Rarity": "Nightmare"
+		},
+		"ShadowOfAfton": {
+			"Chances": {"Shadow of Afton": 1},
+			"Image": "rbxassetid://113528059489896",
+			"Name": "Shadow of Afton Present",
+			"Rarity": "Nightmare"
+		},
+		"SoulmatePuppet": {
+			"Chances": {"Soulmate Puppet": 1},
+			"Image": "rbxassetid://82665433592632",
+			"Name": "Soulmate Puppet Present",
+			"Rarity": "Nightmare"
+		},
+		"Space1": {
+			"Chances": {"Android Mangle": 1, "Cosplushtrap": 39.9, "Planet Buster Scott": 0.1, "Raider Freddy": 60},
+			"Image": "rbxassetid://136156993524311",
+			"Name": "Space Present",
+			"Rarity": "Secret"
+		},
+		"SpringBonnie": {
+			"Chances": {"Tarnished Spring Bonnie": 1},
+			"Image": "rbxassetid://18777706035",
+			"Name": "Tarnished Spring Bonnie",
+			"Rarity": "Secret"
+		},
+		"SpringTrooper": {
+			"Chances": {"Spring Trooper": 1},
+			"Image": "rbxassetid://133506580522875",
+			"Name": "Spring Trooper Present",
+			"Rarity": "Nightmare"
+		},
+		"StardropPresent": {
+			"Chances": {"Stardrop": 1},
+			"Image": "rbxassetid://112133622909747",
+			"Name": "Stardrop Present",
+			"Rarity": "Nightmare"
+		},
+		"SteveRaglan": {
+			"Chances": {"Steve Raglan": 1},
+			"Image": "rbxassetid://110343218009764",
+			"Name": "Steve Raglan Present",
+			"Rarity": "Nightmare"
+		},
+		"StoneTrapPresent": {
+			"Chances": {"StoneTrap": 1},
+			"Image": "rbxassetid://97444424027823",
+			"Name": "StoneTrap Present",
+			"Rarity": "Nightmare"
+		},
+		"Summer": {
+			"Chances": {"Coco Boy": 5, "Hawaii Endo 02": 34.7, "Leviathan Mangle": 0.05, "Seven Seas Foxy": 0.25, "Summer Toy Bonnie": 60},
+			"Image": "rbxassetid://18205768905",
+			"Rarity": "Secret"
+		},
+		"SuperFreddyPresent": {
+			"Chances": {"Super Freddy": 1},
+			"Image": "rbxassetid://79333436020013",
+			"Name": "Super Freddy Present",
+			"Rarity": "Nightmare"
+		},
+		"TarnishedFredbear": {
+			"Chances": {"Tarnished Fredbear": 1},
+			"Image": "rbxassetid://127168603881244",
+			"Name": "Tarnished Fredbear Present",
+			"Rarity": "Secret"
+		},
+		"TheKing": {
+			"Chances": {"The King": 1},
+			"Image": "rbxassetid://140388125208066",
+			"Name": "The King Present",
+			"Rarity": "Nightmare"
+		},
+		"ThePrincess": {
+			"Chances": {"The Princess": 1},
+			"Image": "rbxassetid://138670938174177",
+			"Name": "The Princess Present",
+			"Rarity": "Secret"
+		},
+		"TitanicPresent": {
+			"Chances": {"Augmented Endo": 99.9, "Goliath Endo Freddy": 0.1, "Juggernaut Bonnie": 0.1},
+			"Image": "rbxassetid://102157598294560",
+			"Name": "Titanic Present",
+			"Rarity": "Secret"
+		},
+		"TriceratopsChicaPresent": {
+			"Chances": {"Triceratops Chica": 1},
+			"Image": "rbxassetid://105743890789659",
+			"Name": "Triceratops Chica Present",
+			"Rarity": "Nightmare"
+		},
+		"Uncommon": {
+			"Chances": {"Chica": 1, "Freddy": 1},
+			"Image": "rbxassetid://16767154477",
+			"Rarity": "Uncommon"
+		},
+		"VannyPresent": {
+			"Chances": {"Vanny": 1},
+			"Image": "rbxassetid://112795440967716",
+			"Name": "Vanny Present",
+			"Rarity": "Nightmare"
+		},
+		"VengefulScottPresent": {
+			"Chances": {"Vengeful Scott": 1},
+			"Image": "rbxassetid://116871367671784",
+			"Name": "Vengeful Scott Present",
+			"Rarity": "Secret"
+		},
+		"WarMachineFoxy": {
+			"Chances": {"War Machine Foxy": 1},
+			"Image": "rbxassetid://18365229444",
+			"Name": "War Machine Foxy",
+			"Rarity": "Nightmare"
+		},
+		"Western": {
+			"Chances": {"BlindEye Foxy": 0.25, "Cowboy Freddy": 59.7, "Maestro Puppet": 35, "Outlaw Freddy": 0.05, "Tavern Chica": 5},
+			"Image": "rbxassetid://84630974795856",
+			"Rarity": "Secret"
+		},
+		"WetFloorBot": {
+			"Chances": {"Wet Floor Bot": 1},
+			"Image": "rbxassetid://112851991679799",
+			"Name": "Wet Floor Bot Present",
+			"Rarity": "Secret"
+		},
+		"Witch Toy Chica": {
+			"Chances": {"Witch Toy Chica": 1},
+			"Image": "rbxassetid://18364392347",
+			"Rarity": "Secret"
+		},
+		"ZeusFredeus": {
+			"Chances": {"Zeus Fredeus": 1},
+			"Image": "rbxassetid://106382150719174",
+			"Name": "Zeus Fredeus Present",
+			"Rarity": "Secret"
+		}
+	}
+}

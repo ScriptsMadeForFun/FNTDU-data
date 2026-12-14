@@ -1,0 +1,133 @@
+{
+	"AftonsWrench": {"Description": "Used to unlock stat rerolls on a unit.", "Image": "rbxassetid://114360514805670", "Name": "Afton's Wrench", "Rarity": "Nightmare"},
+	"Agony": {"Description": "Crafting Item", "Image": "rbxassetid://80223070079492", "Name": "Agony", "Rarity": "Rare", "Usable": false},
+	"Balloon": {"Description": "Crafting Item", "Image": "rbxassetid://123734811441521", "Name": "Balloon", "Rarity": "Secret", "Usable": false},
+	"Battery": {"Description": "Crafting Item", "Image": "", "Name": "Battery", "Rarity": "Rare", "Usable": false},
+	"BlueKey": {
+		"Description": "So let us seek, with open eyes, The hidden patterns, in disguise. Decode the days, their tangled weave, And in that link, true solace cleave.",
+		"Image": "rbxassetid://83149099844400",
+		"Name": "Blue Key",
+		"Rarity": "Forgotten",
+		"Usable": false
+	},
+	"CandyCane": {"Description": "Crafting Item", "Image": "rbxassetid://125912739367220", "Name": "Candy Cane", "Rarity": "Secret", "Usable": false},
+	"DoubleSpeed": {"Description": "Grants access to 2x game speed", "Image": "rbxassetid://101396548436313", "Name": "2x Game Speed", "Rarity": "Nightmare", "Usable": true},
+	"EpicRemnant": {"Description": "Make any epic unit shiny", "Image": "rbxassetid://17628866369", "Name": "Epic Remnant", "Rarity": "Epic", "Usable": true},
+	"EternalGlass": {"Description": "Crafting Item", "Image": "rbxassetid://138091177867527", "Name": "Eternal Glass", "Rarity": "Rare", "Usable": false},
+	"EventPass": {
+		"Description": "Gives the Christmas premium pass",
+		"Image": "rbxassetid://135741146672143",
+		"Name": "Christmas Pass Ticket",
+		"Rarity": "Secret",
+		"Usable": true
+	},
+	"Flashlight": {"Description": "Crafting Item", "Image": "rbxassetid://133377596734432", "Name": "Flashlight", "Rarity": "Rare", "Usable": false},
+	"Gear": {"Description": "Crafting Item", "Image": "rbxassetid://107093589452173", "Name": "Gear", "Rarity": "Rare", "Usable": false},
+	"GoldenLock": {"Description": "Crafting Item", "Image": "rbxassetid://74649146853807", "Name": "Binding Lock", "Rarity": "Rare", "Usable": false},
+	"GreenKey": {
+		"Description": "A string of ones and zeros, intricate and sly, A secret language, speaking to the eye Of those who know the key, the cipher's art, To unlock meanings held within the heart Of digital dominion, where data streams and flows, And hidden messages in pixel patterns show.",
+		"Image": "rbxassetid://98470567963487",
+		"Name": "Green Key",
+		"Rarity": "Forgotten",
+		"Usable": false
+	},
+	"HeadAPF": {
+		"Description": "Do I remind you of someone? It would be unfortunate to be wrong, who am I?",
+		"Image": "rbxassetid://121005473965996",
+		"Name": "Head",
+		"Rarity": "Forgotten",
+		"Usable": false
+	},
+	"IceSouls": {"Description": "Used for Christmas enchants", "Image": "rbxassetid://99300362062693", "Name": "Festive Souls", "Rarity": "Secret"},
+	"LeftArmAPF": {"Description": "Do you like surprises?", "Image": "rbxassetid://139131581091910", "Name": "Left Arm", "Rarity": "Forgotten", "Usable": false},
+	"LeftLegAPF": {"Description": "I'll show you all to my brand new friend!", "Image": "rbxassetid://76222511590496", "Name": "Left Leg", "Rarity": "Forgotten", "Usable": false},
+	"LuckPotion": {
+		"Description": "Gives 1.5x luck for 30 minutes (NOT STACKABLE)",
+		"Image": "rbxassetid://125363591801391",
+		"Name": "Luck Potion",
+		"Rarity": "Secret",
+		"Usable": true
+	},
+	"MatchSpeedTicket": {
+		"Description": "Redeem to permanently unlock 3x speed.",
+		"Image": "rbxassetid://101396548436313",
+		"Name": "3x Match Speed Ticket",
+		"Rarity": "Nightmare",
+		"Usable": true
+	},
+	"Moon": {"Description": "Crafting Item", "Image": "rbxassetid://133211702091842", "Name": "Moon", "Rarity": "Secret", "Usable": false},
+	"MythicRemnant": {"Description": "Make any mythic unit shiny", "Image": "rbxassetid://17645359361", "Name": "Mythic Remnant", "Rarity": "Mythic", "Usable": true},
+	"OldTV": {"Description": "Crafting Item", "Image": "rbxassetid://79903371300338", "Name": "Old TV", "Rarity": "Rare", "Usable": false},
+	"Pizza": {"Description": "Crafting Item", "Image": "rbxassetid://138130971515753", "Name": "Pizza", "Rarity": "Rare", "Usable": false},
+	"PremiumPassTicket": {"Description": "Gives the premium season pass", "Image": "rbxassetid://17487016572", "Name": "Premium Pass Ticket", "Rarity": "Secret", "Usable": true},
+	"PurpleKey": {
+		"Description": "In shadows deep where whispers creep, A flickering screen, the secrets we keep, A video plays, with a haunting fright, Unraveling threads woven through night.",
+		"Image": "rbxassetid://74037124105431",
+		"Name": "Purple Key",
+		"Rarity": "Forgotten",
+		"Usable": false
+	},
+	"QuickOpen": {
+		"Description": "Gives access to open x25 presents and x50 summons",
+		"Image": "rbxassetid://135870025060588",
+		"Name": "Quick Open",
+		"Rarity": "Nightmare",
+		"Usable": true
+	},
+	"RareRemnant": {"Description": "Make any rare unit shiny", "Image": "rbxassetid://17645357275", "Name": "Rare Remnant", "Rarity": "Rare", "Usable": true},
+	"RedKey": {
+		"Description": "U2VlayB0aGUgbWFzayB0c nlpbmcgdG8gZmluZCBsaWZl",
+		"Image": "rbxassetid://82983686589457",
+		"Name": "Red Key",
+		"Rarity": "Forgotten",
+		"Usable": false
+	},
+	"RightArmAPF": {"Description": "An unfortunate fate for you arises!", "Image": "rbxassetid://109878407499470", "Name": "Right Arm", "Rarity": "Forgotten", "Usable": false},
+	"RightLegAPF": {"Description": "Find out who or you'll meet your end!", "Image": "rbxassetid://86748904762421", "Name": "Right Leg", "Rarity": "Forgotten", "Usable": false},
+	"Ruby": {"Description": "Crafting Item", "Image": "rbxassetid://93917748033924", "Name": "Ruby", "Rarity": "Secret", "Usable": false},
+	"SecretRemnant": {"Description": "Make any secret unit shiny", "Image": "rbxassetid://17645427747", "Name": "Secret Remnant", "Rarity": "Secret", "Usable": true},
+	"SheriffPass": {
+		"Description": "Gives the wild west premium pass",
+		"Image": "rbxassetid://116535100767452",
+		"Name": "Sheriff's Pass Ticket",
+		"Rarity": "Nightmare",
+		"Usable": true
+	},
+	"ShinyHunter": {"Description": "Gives greater shiny luck", "Image": "rbxassetid://118971383682792", "Name": "Shiny Hunter", "Rarity": "Nightmare", "Usable": true},
+	"ShinyHunterTicket": {
+		"Description": "Permanently doubles your shiny chance: 2% to 4% in summons and 1% to 2% in presents.",
+		"Image": "rbxassetid://118971383682792",
+		"Name": "Shiny Hunter Ticket",
+		"Rarity": "Nightmare",
+		"Usable": true
+	},
+	"Snowman": {"Description": "Crafting Item", "Image": "rbxassetid://120304545112772", "Name": "Snowman", "Rarity": "Secret", "Usable": false},
+	"Soul": {"Description": "Crafting Item", "Image": "rbxassetid://113741147309700", "Name": "Crying Soul", "Rarity": "Rare", "Usable": false},
+	"Souls": {"Description": "Used to enchant units", "Image": "rbxassetid://17758801602", "Name": "Souls", "Rarity": "Epic"},
+	"StatChips": {"Description": "Used to reroll stats on units.", "Image": "rbxassetid://84729344070974", "Name": "Stat Chips", "Rarity": "Secret"},
+	"Sun": {"Description": "Crafting Item", "Image": "rbxassetid://126486548356082", "Name": "Sun", "Rarity": "Secret", "Usable": false},
+	"SuperLuckPotion": {
+		"Description": "Gives 2x luck for 30 minutes (NOT STACKABLE)",
+		"Image": "rbxassetid://74599300000097",
+		"Name": "Super Luck Potion",
+		"Rarity": "Secret",
+		"Usable": true
+	},
+	"TorsoAPF": {"Description": "Chances and chaos keep things fun!", "Image": "rbxassetid://83681182775154", "Name": "Torso", "Rarity": "Forgotten", "Usable": false},
+	"UncommonRemnant": {"Description": "Make any uncommon unit shiny", "Image": "rbxassetid://17645435518", "Name": "Uncommon Remnant", "Rarity": "Uncommon", "Usable": true},
+	"VIPTicket": {"Description": "Gives the VIP gamepass", "Image": "rbxassetid://16780640693", "Name": "VIP Ticket", "Rarity": "Secret", "Usable": true},
+	"WhiteKey": {
+		"Description": "The binary maze, a grid of starkest white, zero and one, a blinding, endless light. Each path a choice, a bit, a yes or no, where forward steps to further dead ends go.",
+		"Image": "rbxassetid://70923308293820",
+		"Name": "White Key",
+		"Rarity": "Forgotten",
+		"Usable": false
+	},
+	"YellowKey": {
+		"Description": "In a world where whispers twist and twine, we gather our thoughts, let the oddities shine. A day of reversal, where meanings stray, welcome, my friends, to Decode Reverse Day.",
+		"Image": "rbxassetid://77887607939499",
+		"Name": "Yellow Key",
+		"Rarity": "Forgotten",
+		"Usable": false
+	}
+}
