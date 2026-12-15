@@ -1952,10 +1952,10 @@
 		"Rarity": "Apex",
 		"Type": "Pierce Spread + Slow",
 		"Upgrades": [
-			{"Cooldown": 2, "Damage": 85714, "Price": 0, "Range": 30, "Slow": 0.35, "SlowTime": 4, "TrueStun": 0.4},
-			{"Cooldown": 1.8, "Damage": 97143, "Price": 50000, "Range": 34, "Slow": 0.35, "SlowTime": 4, "TrueStun": 0.4},
-			{"Cooldown": 1.7, "Damage": 108571, "Price": 60000, "Range": 37, "Slow": 0.35, "SlowTime": 4, "TrueStun": 0.4},
-			{"Cooldown": 1.5, "Damage": 120000, "Price": 75000, "Range": 40, "Slow": 0.35, "SlowTime": 4, "TrueStun": 0.4}
+			{"Cooldown": 2, "Damage": 85000, "Price": 0, "Range": 30, "Slow": 0.35, "SlowTime": 4, "TrueStun": 0.4},
+			{"Cooldown": 1.8, "Damage": 120000, "Price": 50000, "Range": 34, "Slow": 0.35, "SlowTime": 4, "TrueStun": 0.4},
+			{"Cooldown": 1.7, "Damage": 175000, "Price": 60000, "Range": 37, "Slow": 0.35, "SlowTime": 4, "TrueStun": 0.4},
+			{"Cooldown": 1.5, "Damage": 250000, "Price": 75000, "Range": 40, "Slow": 0.35, "SlowTime": 4, "TrueStun": 0.4}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
