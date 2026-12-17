@@ -6,6 +6,7 @@
 		"Passive": {"Description": "Deal +33% damage if on the same team as OMC or OMK.", "Name": "Double Trouble"},
 		"PlacePrice": 11340,
 		"Rarity": "Nightmare",
+		"Synergy": {"Bonus": 0.33, "Match": ["Old Man"]},
 		"Type": "AOE",
 		"Upgrades": [
 			{"Cooldown": 0.25, "Damage": 4000, "Price": 0, "Range": 30},
@@ -24,11 +25,11 @@
 		"Rarity": "Nightmare",
 		"Type": "Continuous Slow",
 		"Upgrades": [
-			{"ChargeLength": 2.5, "Cooldown": 0.25, "Damage": 6000, "Price": 0, "Range": 20, "RechargeLength": 2, "Slow": 0.4, "SlowTime": 1},
-			{"ChargeLength": 2.5, "Cooldown": 0.25, "Damage": 7000, "Price": 50000, "Range": 25, "RechargeLength": 2, "Slow": 0.4, "SlowTime": 1},
-			{"ChargeLength": 2.5, "Cooldown": 0.25, "Damage": 8000, "Price": 55000, "Range": 28, "RechargeLength": 2, "Slow": 0.4, "SlowTime": 1},
-			{"ChargeLength": 2.5, "Cooldown": 0.25, "Damage": 9000, "Price": 60000, "Range": 30, "RechargeLength": 2, "Slow": 0.4, "SlowTime": 1},
-			{"ChargeLength": 2.5, "Cooldown": 0.25, "Damage": 10000, "Price": 70000, "Range": 35, "RechargeLength": 2, "Slow": 0.4, "SlowTime": 1}
+			{"ChargeEffectTime": 0.5, "ChargeLength": 2.5, "ChargeSlow": 0.3, "Cooldown": 0.25, "Damage": 6000, "Price": 0, "Range": 20, "RechargeLength": 2, "Slow": 0.4, "SlowTime": 1},
+			{"ChargeEffectTime": 0.5, "ChargeLength": 2.5, "ChargeSlow": 0.3, "Cooldown": 0.25, "Damage": 7000, "Price": 50000, "Range": 25, "RechargeLength": 2, "Slow": 0.4, "SlowTime": 1},
+			{"ChargeEffectTime": 0.5, "ChargeLength": 2.5, "ChargeSlow": 0.3, "Cooldown": 0.25, "Damage": 8000, "Price": 55000, "Range": 28, "RechargeLength": 2, "Slow": 0.4, "SlowTime": 1},
+			{"ChargeEffectTime": 0.5, "ChargeLength": 2.5, "ChargeSlow": 0.3, "Cooldown": 0.25, "Damage": 9000, "Price": 60000, "Range": 30, "RechargeLength": 2, "Slow": 0.4, "SlowTime": 1},
+			{"ChargeEffectTime": 0.5, "ChargeLength": 2.5, "ChargeSlow": 0.3, "Cooldown": 0.25, "Damage": 10000, "Price": 70000, "Range": 35, "RechargeLength": 2, "Slow": 0.4, "SlowTime": 1}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -119,16 +120,17 @@
 		"Rarity": "Secret",
 		"Type": "Nuke + Passive",
 		"Upgrades": [
-			{"Cooldown": 2.5, "Damage": 4000, "Price": 0, "Range": 25, "Slow": 0, "SlowTime": 0.5},
-			{"Cooldown": 2.4, "Damage": 5000, "Price": 10000, "Range": 27, "Slow": 0, "SlowTime": 0.5},
-			{"Cooldown": 2.3, "Damage": 6500, "Price": 20000, "Range": 30, "Slow": 0, "SlowTime": 0.5},
-			{"Cooldown": 2.2, "Damage": 8000, "Price": 30000, "Range": 34, "Slow": 0, "SlowTime": 0.5},
-			{"Cooldown": 2.1, "Damage": 12000, "Price": 40000, "Range": 37, "Slow": 0, "SlowTime": 0.5},
-			{"Cooldown": 2, "Damage": 15000, "Price": 80000, "Range": 40, "Slow": 0, "SlowTime": 0.5}
+			{"Cooldown": 2.5, "Damage": 4000, "HitCount": 2, "HitInterval": 0.25, "Price": 0, "Range": 25, "Slow": 0, "SlowTime": 0.5},
+			{"Cooldown": 2.4, "Damage": 5000, "HitCount": 2, "HitInterval": 0.25, "Price": 10000, "Range": 27, "Slow": 0, "SlowTime": 0.5},
+			{"Cooldown": 2.3, "Damage": 6500, "HitCount": 2, "HitInterval": 0.25, "Price": 20000, "Range": 30, "Slow": 0, "SlowTime": 0.5},
+			{"Cooldown": 2.2, "Damage": 8000, "HitCount": 2, "HitInterval": 0.25, "Price": 30000, "Range": 34, "Slow": 0, "SlowTime": 0.5},
+			{"Cooldown": 2.1, "Damage": 12000, "HitCount": 2, "HitInterval": 0.25, "Price": 40000, "Range": 37, "Slow": 0, "SlowTime": 0.5},
+			{"Cooldown": 2, "Damage": 15000, "HitCount": 2, "HitInterval": 0.25, "Price": 80000, "Range": 40, "Slow": 0, "SlowTime": 0.5}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
 	"Apollo's Moon": {
+		"Ability": {"Cooldown": 8, "Kind": "Pulse", "Multi": 1, "Wither": 1.25, "WitherTime": 3},
 		"Image": "rbxassetid://92233400124489",
 		"Max": 1,
 		"Offset": 0,
@@ -449,6 +451,7 @@
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
 	"Blimp Boy": {
+		"Ability": {"Cooldown": 40, "Kind": "Nuke", "Multi": 75, "Radius": 15, "Slow": 0.4, "SlowTime": 10, "Wither": 1.2, "WitherTime": 10},
 		"Image": "rbxassetid://136167482897006",
 		"Max": 1,
 		"Offset": 0,
@@ -584,10 +587,10 @@
 		"Rarity": "Nightmare",
 		"Type": "Splash Farm",
 		"Upgrades": [
-			{"Cooldown": 0.25, "Damage": 500, "MoneyBoost": 2, "Price": 0, "Range": 18},
-			{"Cooldown": 0.25, "Damage": 750, "MoneyBoost": 2, "Price": 6000, "Range": 20},
-			{"Cooldown": 0.25, "Damage": 1000, "MoneyBoost": 2, "Price": 8000, "Range": 22},
-			{"Cooldown": 0.25, "Damage": 1250, "MoneyBoost": 2, "Price": 10000, "Range": 25}
+			{"Cooldown": 0.25, "Damage": 500, "MoneyBoost": 2, "Price": 0, "Range": 18, "SelfMoneyBoost": 2},
+			{"Cooldown": 0.25, "Damage": 750, "MoneyBoost": 2, "Price": 6000, "Range": 20, "SelfMoneyBoost": 2},
+			{"Cooldown": 0.25, "Damage": 1000, "MoneyBoost": 2, "Price": 8000, "Range": 22, "SelfMoneyBoost": 2},
+			{"Cooldown": 0.25, "Damage": 1250, "MoneyBoost": 2, "Price": 10000, "Range": 25, "SelfMoneyBoost": 2}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -706,6 +709,7 @@
 		"Passive": {"Description": "This unit gains a stackable +20% damage bonus for each unique rarity on the team.", "Name": "Colors of the Rainbow"},
 		"PlacePrice": 41000,
 		"Rarity": "Nightmare",
+		"Synergy": {"Bonus": 0.2, "UniqueRarities": true},
 		"Type": "Continous Pierce Spread",
 		"Upgrades": [
 			{"Cooldown": 0.25, "Damage": 4000, "Price": 0, "Range": 30},
@@ -716,6 +720,7 @@
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
 	"Chicasaurus Rex": {
+		"Ability": {"Cooldown": 30, "Kind": "MapStrike", "Multi": 15, "ShinyWither": 1.2, "Wither": 1.1, "WitherTime": 15},
 		"Image": "rbxassetid://139482431949632",
 		"Max": 1,
 		"Offset": 2.2,
@@ -735,6 +740,7 @@
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
 	"Chicazilla": {
+		"Ability": {"Charge": 5, "Cooldown": 25, "Duration": 10, "Kind": "Beam", "Multi": 1.8, "Tick": 1},
 		"Image": "rbxassetid://85789248456776",
 		"Max": 1,
 		"Offset": 2.7,
@@ -779,6 +785,7 @@
 		},
 		"PlacePrice": 22500,
 		"Rarity": "Nightmare",
+		"Synergy": {"Bonus": 0.4, "Cap": 1.2, "Match": ["trap", "Ballora"], "PerUnit": true},
 		"Type": "Slash Stun",
 		"Upgrades": [
 			{"Cooldown": 3.25, "Damage": 4782, "Price": 0, "Range": 28, "Slow": 0, "SlowTime": 0.5},
@@ -1056,10 +1063,10 @@
 		"Rarity": "Apex",
 		"Type": "AOE + Passive",
 		"Upgrades": [
-			{"Bleed": 0.4, "BleedTime": 3, "Cooldown": 2, "Damage": 96296, "Price": 0, "Range": 25},
-			{"Bleed": 0.4, "BleedTime": 3, "Cooldown": 2, "Damage": 115556, "Price": 80000, "Range": 30},
-			{"Bleed": 0.4, "BleedTime": 3, "Cooldown": 2, "Damage": 134815, "Price": 90000, "Range": 32},
-			{"Bleed": 0.4, "BleedTime": 3, "Cooldown": 2, "Damage": 160000, "Price": 100000, "Range": 35}
+			{"Bleed": 0.4, "BleedTime": 3, "Cooldown": 2, "Damage": 96296, "EveryNth": 3, "NthEffectsOnly": true, "NthMulti": 4, "PerEnemyBonus": 0.01, "Price": 0, "Range": 25},
+			{"Bleed": 0.4, "BleedTime": 3, "Cooldown": 2, "Damage": 115556, "EveryNth": 3, "NthEffectsOnly": true, "NthMulti": 4, "PerEnemyBonus": 0.01, "Price": 80000, "Range": 30},
+			{"Bleed": 0.4, "BleedTime": 3, "Cooldown": 2, "Damage": 134815, "EveryNth": 3, "NthEffectsOnly": true, "NthMulti": 4, "PerEnemyBonus": 0.01, "Price": 90000, "Range": 32},
+			{"Bleed": 0.4, "BleedTime": 3, "Cooldown": 2, "Damage": 160000, "EveryNth": 3, "NthEffectsOnly": true, "NthMulti": 4, "PerEnemyBonus": 0.01, "Price": 100000, "Range": 35}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -1148,6 +1155,7 @@
 		"Offset": 0,
 		"Passive": {"Description": "Every attack has a 33% chance for a different effect of Slow (55% for 1s), Stun (0.5s) and Wither (15% for 1s)", "Name": "Randomizer"},
 		"PlacePrice": 6000,
+		"RandomEffects": [{"Slow": 0.45, "SlowTime": 1}, {"Stun": 0.5}, {"Wither": 1.15, "WitherTime": 1}],
 		"Rarity": "Secret",
 		"Type": "Cone AOE",
 		"Upgrades": [
@@ -1232,10 +1240,10 @@
 		"Rarity": "Nightmare",
 		"Type": "Splash + Stun",
 		"Upgrades": [
-			{"Cooldown": 2.7, "Damage": 15000, "Price": 0, "Range": 25, "Slow": 0.4, "SlowTime": 3},
-			{"Cooldown": 2.7, "Damage": 17000, "Price": 7000, "Range": 28, "Slow": 0.4, "SlowTime": 3},
-			{"Cooldown": 2.7, "Damage": 19200, "Price": 9000, "Range": 32, "Slow": 0.4, "SlowTime": 3},
-			{"Cooldown": 2.7, "Damage": 21600, "Price": 11000, "Range": 35, "Slow": 0.4, "SlowTime": 3}
+			{"Cooldown": 2.7, "Damage": 15000, "Price": 0, "Range": 25, "Slow": 0.4, "SlowTime": 3, "Stun": 0.5},
+			{"Cooldown": 2.7, "Damage": 17000, "Price": 7000, "Range": 28, "Slow": 0.4, "SlowTime": 3, "Stun": 0.5},
+			{"Cooldown": 2.7, "Damage": 19200, "Price": 9000, "Range": 32, "Slow": 0.4, "SlowTime": 3, "Stun": 0.5},
+			{"Cooldown": 2.7, "Damage": 21600, "Price": 11000, "Range": 35, "Slow": 0.4, "SlowTime": 3, "Stun": 0.5}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -1474,6 +1482,7 @@
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
 	"Engineer Chica": {
+		"Ability": {"Cooldown": 30, "Kind": "Nuke", "Multi": 120, "Radius": 15, "Stun": 2.5},
 		"Image": "rbxassetid://93532497758458",
 		"Max": 2,
 		"NoEnemyAttack": true,
@@ -1680,6 +1689,7 @@
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
 	"Flipside Freddy": {
+		"ExitPortal": {"Cooldown": 60, "Duration": 4},
 		"Image": "rbxassetid://98510603589544",
 		"Max": 1,
 		"NoEnemyAttack": true,
@@ -1690,6 +1700,7 @@
 		},
 		"PlacePrice": 99999,
 		"Rarity": "Nightmare",
+		"Synergy": {"Bonus": 0.25, "Match": ["Glitch"]},
 		"Type": "Slash + Passive",
 		"Upgrades": [
 			{"Cooldown": 5, "Damage": 65000, "Price": 0, "Range": 25},
@@ -1757,48 +1768,13 @@
 		},
 		"PlacePrice": 45000,
 		"Rarity": "Forgotten",
+		"Turrets": {"ChargeDelay": 1, "ChargeEvery": 5, "ChargeMulti": 2, "ChargeRadius": 10, "Interval": 20, "Max": 6},
 		"Type": "Chain Splash + Passive",
 		"Upgrades": [
-			{
-				"Cooldown": 5,
-				"Damage": 60000,
-				"Mini Fossilized Puppet Turret1": {"Cooldown": 0.25, "Damage": 1000, "Range": 28},
-				"Mini Fossilized Puppet Turret2": {"Cooldown": 0.25, "Damage": 1000, "Range": 28},
-				"Mini Fossilized Puppet Turret3": {"Cooldown": 0.25, "Damage": 1000, "Range": 28},
-				"Price": 0,
-				"Range": 28,
-				"RangeBoost": 1.2
-			},
-			{
-				"Cooldown": 5,
-				"Damage": 70000,
-				"Mini Fossilized Puppet Turret1": {"Cooldown": 0.25, "Damage": 1400, "Range": 31},
-				"Mini Fossilized Puppet Turret2": {"Cooldown": 0.25, "Damage": 1400, "Range": 31},
-				"Mini Fossilized Puppet Turret3": {"Cooldown": 0.25, "Damage": 1400, "Range": 31},
-				"Price": 60000,
-				"Range": 31,
-				"RangeBoost": 1.2
-			},
-			{
-				"Cooldown": 5,
-				"Damage": 85000,
-				"Mini Fossilized Puppet Turret1": {"Cooldown": 0.25, "Damage": 1700, "Range": 33},
-				"Mini Fossilized Puppet Turret2": {"Cooldown": 0.25, "Damage": 1700, "Range": 33},
-				"Mini Fossilized Puppet Turret3": {"Cooldown": 0.25, "Damage": 1700, "Range": 33},
-				"Price": 75000,
-				"Range": 33,
-				"RangeBoost": 1.2
-			},
-			{
-				"Cooldown": 5,
-				"Damage": 110000,
-				"Mini Fossilized Puppet Turret1": {"Cooldown": 0.25, "Damage": 2200, "Range": 35},
-				"Mini Fossilized Puppet Turret2": {"Cooldown": 0.25, "Damage": 2200, "Range": 35},
-				"Mini Fossilized Puppet Turret3": {"Cooldown": 0.25, "Damage": 2200, "Range": 35},
-				"Price": 90000,
-				"Range": 35,
-				"RangeBoost": 1.2
-			}
+			{"Cooldown": 5, "Damage": 60000, "Mini Fossilized Puppet Turret1": {"Cooldown": 0.25, "Damage": 1000, "Range": 28}, "Mini Fossilized Puppet Turret2": {"Cooldown": 0.25, "Damage": 1000, "Range": 28}, "Mini Fossilized Puppet Turret3": {"Cooldown": 0.25, "Damage": 1000, "Range": 28}, "Price": 0, "Range": 28, "RangeBoost": 1.2},
+			{"Cooldown": 5, "Damage": 70000, "Mini Fossilized Puppet Turret1": {"Cooldown": 0.25, "Damage": 1400, "Range": 31}, "Mini Fossilized Puppet Turret2": {"Cooldown": 0.25, "Damage": 1400, "Range": 31}, "Mini Fossilized Puppet Turret3": {"Cooldown": 0.25, "Damage": 1400, "Range": 31}, "Price": 60000, "Range": 31, "RangeBoost": 1.2},
+			{"Cooldown": 5, "Damage": 85000, "Mini Fossilized Puppet Turret1": {"Cooldown": 0.25, "Damage": 1700, "Range": 33}, "Mini Fossilized Puppet Turret2": {"Cooldown": 0.25, "Damage": 1700, "Range": 33}, "Mini Fossilized Puppet Turret3": {"Cooldown": 0.25, "Damage": 1700, "Range": 33}, "Price": 75000, "Range": 33, "RangeBoost": 1.2},
+			{"Cooldown": 5, "Damage": 110000, "Mini Fossilized Puppet Turret1": {"Cooldown": 0.25, "Damage": 2200, "Range": 35}, "Mini Fossilized Puppet Turret2": {"Cooldown": 0.25, "Damage": 2200, "Range": 35}, "Mini Fossilized Puppet Turret3": {"Cooldown": 0.25, "Damage": 2200, "Range": 35}, "Price": 90000, "Range": 35, "RangeBoost": 1.2}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -1927,6 +1903,7 @@
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
 	"Frost Queen Ballora": {
+		"AttackShape": "aoe",
 		"Image": "rbxassetid://134318454455185",
 		"Max": 2,
 		"NoEnemyAttack": true,
@@ -1952,10 +1929,10 @@
 		"Rarity": "Apex",
 		"Type": "Pierce Spread + Slow",
 		"Upgrades": [
-			{"Cooldown": 2, "Damage": 85000, "Price": 0, "Range": 30, "Slow": 0.35, "SlowTime": 4, "TrueStun": 0.4},
-			{"Cooldown": 1.8, "Damage": 120000, "Price": 50000, "Range": 34, "Slow": 0.35, "SlowTime": 4, "TrueStun": 0.4},
-			{"Cooldown": 1.7, "Damage": 175000, "Price": 60000, "Range": 37, "Slow": 0.35, "SlowTime": 4, "TrueStun": 0.4},
-			{"Cooldown": 1.5, "Damage": 250000, "Price": 75000, "Range": 40, "Slow": 0.35, "SlowTime": 4, "TrueStun": 0.4}
+			{"AuraSlow": 0.35, "AuraSlowTime": 1, "Cooldown": 2, "Damage": 85000, "Price": 0, "Range": 30, "Slow": 0.35, "SlowTime": 4, "TrueStun": 0.4},
+			{"AuraSlow": 0.35, "AuraSlowTime": 1, "Cooldown": 1.8, "Damage": 120000, "Price": 50000, "Range": 34, "Slow": 0.35, "SlowTime": 4, "TrueStun": 0.4},
+			{"AuraSlow": 0.35, "AuraSlowTime": 1, "Cooldown": 1.7, "Damage": 175000, "Price": 60000, "Range": 37, "Slow": 0.35, "SlowTime": 4, "TrueStun": 0.4},
+			{"AuraSlow": 0.35, "AuraSlowTime": 1, "Cooldown": 1.5, "Damage": 250000, "Price": 75000, "Range": 40, "Slow": 0.35, "SlowTime": 4, "TrueStun": 0.4}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -1970,6 +1947,7 @@
 		},
 		"PlacePrice": 20000,
 		"Rarity": "Nightmare",
+		"TeamBoost": {"Bonus": 0.3, "IncludeSelf": true, "Match": ["Chica", "Ballora", "Baby", "Funtime", "Ennard", "Lolbit", "Bidybab", "Minireena"], "ShinyBonus": 0.625},
 		"Type": "Cone AOE + Boost",
 		"Upgrades": [
 			{"Cooldown": 1, "Damage": 3000, "Price": 0, "Range": 20, "RangeBoost": 1.25},
@@ -2017,6 +1995,7 @@
 		"Passive": {"Description": "Every 6 seconds Gaia Chica summons a cupcake trap with health equal to her damage. (Max traps 200 per placement)", "Name": "Flourish"},
 		"PlacePrice": 50000,
 		"Rarity": "Forgotten",
+		"Trap": {"Asset": "GaiaTrap", "Grid": 4, "HealthFromDamage": true, "Interval": 6, "Max": 200},
 		"Type": "Pierce Spread + Traps",
 		"Upgrades": [
 			{"Cooldown": 4, "Damage": 50000, "Price": 0, "Range": 30},
@@ -2073,6 +2052,7 @@
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
 	"Gilded Jester Puppet": {
+		"Ability": {"Cooldown": 10, "Kind": "Pulse", "Multi": 5},
 		"Image": "rbxassetid://103324053538505",
 		"Max": 2,
 		"NoEnemyAttack": true,
@@ -2105,10 +2085,10 @@
 		"Rarity": "Apex",
 		"Type": "AOE + Passive",
 		"Upgrades": [
-			{"Bleed": 0.4, "BleedTime": 3, "Cooldown": 2, "Damage": 98462, "MoneyBoost": 1.3, "Price": 0, "Range": 25},
-			{"Bleed": 0.4, "BleedTime": 3, "Cooldown": 2, "Damage": 116923, "MoneyBoost": 1.3, "Price": 35000, "Range": 30},
-			{"Bleed": 0.4, "BleedTime": 3, "Cooldown": 2, "Damage": 135385, "MoneyBoost": 1.3, "Price": 40000, "Range": 32},
-			{"Bleed": 0.4, "BleedTime": 3, "Cooldown": 2, "Damage": 160000, "MoneyBoost": 1.3, "Price": 50000, "Range": 35}
+			{"Bleed": 0.4, "BleedTime": 3, "Cooldown": 2, "Damage": 98462, "EveryNth": 3, "MoneyBoost": 1.3, "NthEffectsOnly": true, "NthMulti": 4, "PerEnemyBonus": 0.01, "Price": 0, "Range": 25},
+			{"Bleed": 0.4, "BleedTime": 3, "Cooldown": 2, "Damage": 116923, "EveryNth": 3, "MoneyBoost": 1.3, "NthEffectsOnly": true, "NthMulti": 4, "PerEnemyBonus": 0.01, "Price": 35000, "Range": 30},
+			{"Bleed": 0.4, "BleedTime": 3, "Cooldown": 2, "Damage": 135385, "EveryNth": 3, "MoneyBoost": 1.3, "NthEffectsOnly": true, "NthMulti": 4, "PerEnemyBonus": 0.01, "Price": 40000, "Range": 32},
+			{"Bleed": 0.4, "BleedTime": 3, "Cooldown": 2, "Damage": 160000, "EveryNth": 3, "MoneyBoost": 1.3, "NthEffectsOnly": true, "NthMulti": 4, "PerEnemyBonus": 0.01, "Price": 50000, "Range": 35}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -2134,6 +2114,7 @@
 		"Passive": {"Description": "Glamrock Bonnie Deals +50% damage if on the same team as another bonnie. Attacks apply 17.5% Wither for 1.5 seconds.", "Name": "Team Boost"},
 		"PlacePrice": 42000,
 		"Rarity": "Nightmare",
+		"Synergy": {"Bonus": 0.5, "Match": ["bonnie"]},
 		"Type": "Cone AOE + Passive",
 		"Upgrades": [
 			{"Cooldown": 2, "Damage": 15000, "Price": 0, "Range": 25, "ShinyWither": 1.175, "Wither": 1.175, "WitherTime": 1.5},
@@ -2229,12 +2210,13 @@
 		},
 		"PlacePrice": 45000,
 		"Rarity": "Apex",
+		"TeamBoost": {"Bonus": 0.3, "IncludeSelf": true, "Match": [""]},
 		"Type": "Pierce",
 		"Upgrades": [
-			{"Cooldown": 0.25, "Damage": 10000, "DamageBoost": 1.3, "Price": 0, "Range": 30, "ShinyWither": 1.1, "Wither": 1.1, "WitherTime": 1},
-			{"Cooldown": 0.25, "Damage": 13333, "DamageBoost": 1.3, "Price": 50000, "Range": 35, "ShinyWither": 1.1, "Wither": 1.1, "WitherTime": 1},
-			{"Cooldown": 0.25, "Damage": 16667, "DamageBoost": 1.3, "Price": 60000, "Range": 40, "ShinyWither": 1.1, "Wither": 1.1, "WitherTime": 1},
-			{"Cooldown": 0.25, "Damage": 20000, "DamageBoost": 1.3, "Price": 70000, "Range": 45, "ShinyWither": 1.1, "Wither": 1.1, "WitherTime": 1}
+			{"Cooldown": 0.25, "Damage": 10000, "Execute": 0.2, "ExecuteLarge": 0.085, "Price": 0, "Range": 30, "ShinyWither": 1.1, "Wither": 1.1, "WitherTime": 1},
+			{"Cooldown": 0.25, "Damage": 13333, "Execute": 0.2, "ExecuteLarge": 0.085, "Price": 50000, "Range": 35, "ShinyWither": 1.1, "Wither": 1.1, "WitherTime": 1},
+			{"Cooldown": 0.25, "Damage": 16667, "Execute": 0.2, "ExecuteLarge": 0.085, "Price": 60000, "Range": 40, "ShinyWither": 1.1, "Wither": 1.1, "WitherTime": 1},
+			{"Cooldown": 0.25, "Damage": 20000, "Execute": 0.2, "ExecuteLarge": 0.085, "Price": 70000, "Range": 45, "ShinyWither": 1.1, "Wither": 1.1, "WitherTime": 1}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -2278,56 +2260,13 @@
 		"Passive": {"Description": "Summons spawn every 13 seconds and have health equal to 90 times this unit’s damage. Attacks apply 10% wither", "Name": "Necromancer"},
 		"PlacePrice": 20000,
 		"Rarity": "Apex",
+		"SummonKeepWalking": true,
 		"Type": "Summon + Pierce",
 		"Upgrades": [
-			{
-				"Cooldown": 2,
-				"Damage": 70933,
-				"Health": 500,
-				"Price": 0,
-				"Range": 35,
-				"ShinyWither": 1.1,
-				"Unit": {"Necro Spawn": 1, "Necro Spawn 2": 0},
-				"WalkSpeed": 9,
-				"Wither": 1.1,
-				"WitherTime": 1
-			},
-			{
-				"Cooldown": 1.66,
-				"Damage": 82756,
-				"Health": 500,
-				"Price": 30000,
-				"Range": 40,
-				"ShinyWither": 1.1,
-				"Unit": {"Necro Spawn": 1, "Necro Spawn 2": 0},
-				"WalkSpeed": 9,
-				"Wither": 1.1,
-				"WitherTime": 1
-			},
-			{
-				"Cooldown": 1.33,
-				"Damage": 94578,
-				"Health": 500,
-				"Price": 40000,
-				"Range": 45,
-				"ShinyWither": 1.1,
-				"Unit": {"Necro Spawn": 1, "Necro Spawn 2": 0},
-				"WalkSpeed": 9,
-				"Wither": 1.1,
-				"WitherTime": 1
-			},
-			{
-				"Cooldown": 1.33,
-				"Damage": 106400,
-				"Health": 50000,
-				"Price": 50000,
-				"Range": 50,
-				"ShinyWither": 1.1,
-				"Unit": {"Necro Spawn": 1, "Necro Spawn 2": 0},
-				"WalkSpeed": 9,
-				"Wither": 1.1,
-				"WitherTime": 1
-			}
+			{"Cooldown": 2, "Damage": 70933, "Health": 500, "Price": 0, "Range": 35, "ShinyWither": 1.1, "SummonHealthMulti": 90, "SummonTime": 13, "Unit": {"Necro Spawn": 1, "Necro Spawn 2": 0}, "WalkSpeed": 9, "Wither": 1.1, "WitherTime": 1},
+			{"Cooldown": 1.66, "Damage": 82756, "Health": 500, "Price": 30000, "Range": 40, "ShinyWither": 1.1, "SummonHealthMulti": 90, "SummonTime": 13, "Unit": {"Necro Spawn": 1, "Necro Spawn 2": 0}, "WalkSpeed": 9, "Wither": 1.1, "WitherTime": 1},
+			{"Cooldown": 1.33, "Damage": 94578, "Health": 500, "Price": 40000, "Range": 45, "ShinyWither": 1.1, "SummonHealthMulti": 90, "SummonTime": 13, "Unit": {"Necro Spawn": 1, "Necro Spawn 2": 0}, "WalkSpeed": 9, "Wither": 1.1, "WitherTime": 1},
+			{"Cooldown": 1.33, "Damage": 106400, "Health": 50000, "Price": 50000, "Range": 50, "ShinyWither": 1.1, "SummonHealthMulti": 90, "SummonTime": 13, "Unit": {"Necro Spawn": 1, "Necro Spawn 2": 0}, "WalkSpeed": 9, "Wither": 1.1, "WitherTime": 1}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -2544,11 +2483,11 @@
 		"Rarity": "Secret",
 		"Type": "Charge AOE Burn",
 		"Upgrades": [
-			{"Burn": 3600, "BurnTime": 1, "ChargeTime": 3, "Cooldown": 0.25, "Damage": 1200, "Price": 0, "Range": 20},
-			{"Burn": 4500, "BurnTime": 1, "ChargeTime": 3, "Cooldown": 0.25, "Damage": 1500, "Price": 85000, "Range": 24},
-			{"Burn": 5100, "BurnTime": 1, "ChargeTime": 3, "Cooldown": 0.25, "Damage": 1700, "Price": 90000, "Range": 28},
-			{"Burn": 5700, "BurnTime": 1, "ChargeTime": 3, "Cooldown": 0.25, "Damage": 1900, "Price": 95000, "Range": 32},
-			{"Burn": 6750, "BurnTime": 1, "ChargeTime": 3, "Cooldown": 0.25, "Damage": 2250, "Price": 100000, "Range": 34}
+			{"Burn": 3600, "BurnTime": 1, "ChargeEffectTime": 0.5, "ChargeLength": 3, "ChargeWither": 1.3, "Cooldown": 0.25, "Damage": 1200, "Price": 0, "Range": 20, "RechargeLength": 3},
+			{"Burn": 4500, "BurnTime": 1, "ChargeEffectTime": 0.5, "ChargeLength": 3, "ChargeWither": 1.3, "Cooldown": 0.25, "Damage": 1500, "Price": 85000, "Range": 24, "RechargeLength": 3},
+			{"Burn": 5100, "BurnTime": 1, "ChargeEffectTime": 0.5, "ChargeLength": 3, "ChargeWither": 1.3, "Cooldown": 0.25, "Damage": 1700, "Price": 90000, "Range": 28, "RechargeLength": 3},
+			{"Burn": 5700, "BurnTime": 1, "ChargeEffectTime": 0.5, "ChargeLength": 3, "ChargeWither": 1.3, "Cooldown": 0.25, "Damage": 1900, "Price": 95000, "Range": 32, "RechargeLength": 3},
+			{"Burn": 6750, "BurnTime": 1, "ChargeEffectTime": 0.5, "ChargeLength": 3, "ChargeWither": 1.3, "Cooldown": 0.25, "Damage": 2250, "Price": 100000, "Range": 34, "RechargeLength": 3}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -2562,10 +2501,10 @@
 		"Rarity": "Nightmare",
 		"Type": "Continous Splash + Passive",
 		"Upgrades": [
-			{"Cooldown": 0.5, "Damage": 5000, "Price": 0, "Range": 28},
-			{"Cooldown": 0.5, "Damage": 7500, "Price": 42000, "Range": 32},
-			{"Cooldown": 0.5, "Damage": 10000, "Price": 45000, "Range": 35},
-			{"Cooldown": 0.5, "Damage": 12500, "Price": 48000, "Range": 38}
+			{"Cooldown": 0.5, "Damage": 5000, "FarMulti": 2, "FarRange": 20, "Price": 0, "Range": 28},
+			{"Cooldown": 0.5, "Damage": 7500, "FarMulti": 2, "FarRange": 20, "Price": 42000, "Range": 32},
+			{"Cooldown": 0.5, "Damage": 10000, "FarMulti": 2, "FarRange": 20, "Price": 45000, "Range": 35},
+			{"Cooldown": 0.5, "Damage": 12500, "FarMulti": 2, "FarRange": 20, "Price": 48000, "Range": 38}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -2602,6 +2541,7 @@
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
 	"Into the Pool": {
+		"Ability": {"BossMulti": 3, "Cooldown": 15, "Count": 3, "HpBelow": 0.9, "Kind": "Grab"},
 		"Image": "rbxassetid://131726719551115",
 		"Max": 1,
 		"NoEnemyAttack": true,
@@ -2628,6 +2568,7 @@
 		"Passive": {"Description": "Gains +50% more damage for every Balloon Boy variant on your team.", "Name": "Hello? Hi!"},
 		"PlacePrice": 15000,
 		"Rarity": "Secret",
+		"Synergy": {"Bonus": 0.5, "Match": ["Balloon Boy", "=Plane Boy", "=Coco Boy", "=Blimp Boy", "=Bomber Boy", "=Present Boy", "=Dino Plane Boy"], "PerUnit": true},
 		"Type": "Explosion",
 		"Upgrades": [
 			{"Cooldown": 2, "Damage": 12000, "Price": 0, "Range": 20},
@@ -2706,10 +2647,10 @@
 		"Rarity": "Nightmare",
 		"Type": "Cone AOE",
 		"Upgrades": [
-			{"Cooldown": 2.5, "Damage": 8000, "Price": 0, "Range": 30, "Slow": 0.4, "SlowTime": 5.5},
-			{"Cooldown": 2.5, "Damage": 11000, "Price": 8000, "Range": 32, "Slow": 0.4, "SlowTime": 5.5},
-			{"Cooldown": 2.5, "Damage": 14000, "Price": 10000, "Range": 34, "Slow": 0.4, "SlowTime": 5.5},
-			{"Cooldown": 2.5, "Damage": 17500, "Price": 12000, "Range": 37, "Slow": 0.4, "SlowTime": 5.5}
+			{"Cooldown": 2.5, "Damage": 8000, "Price": 0, "Range": 30, "Slow": 0.4, "SlowTime": 5.5, "Stun": 0.4},
+			{"Cooldown": 2.5, "Damage": 11000, "Price": 8000, "Range": 32, "Slow": 0.4, "SlowTime": 5.5, "Stun": 0.4},
+			{"Cooldown": 2.5, "Damage": 14000, "Price": 10000, "Range": 34, "Slow": 0.4, "SlowTime": 5.5, "Stun": 0.4},
+			{"Cooldown": 2.5, "Damage": 17500, "Price": 12000, "Range": 37, "Slow": 0.4, "SlowTime": 5.5, "Stun": 0.4}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -2723,14 +2664,15 @@
 		"Rarity": "Secret",
 		"Type": "Splash Farm",
 		"Upgrades": [
-			{"Cooldown": 0.75, "Damage": 360, "MoneyBoost": 1.25, "Price": 0, "Range": 18},
-			{"Cooldown": 0.6, "Damage": 400, "MoneyBoost": 1.25, "Price": 600, "Range": 20},
-			{"Cooldown": 0.6, "Damage": 450, "MoneyBoost": 1.25, "Price": 750, "Range": 22},
-			{"Cooldown": 0.5, "Damage": 500, "MoneyBoost": 1.25, "Price": 1250, "Range": 25}
+			{"Cooldown": 0.75, "Damage": 360, "MoneyBoost": 1.25, "Price": 0, "Range": 18, "SelfMoneyBoost": 1.5},
+			{"Cooldown": 0.6, "Damage": 400, "MoneyBoost": 1.25, "Price": 600, "Range": 20, "SelfMoneyBoost": 1.5},
+			{"Cooldown": 0.6, "Damage": 450, "MoneyBoost": 1.25, "Price": 750, "Range": 22, "SelfMoneyBoost": 1.5},
+			{"Cooldown": 0.5, "Damage": 500, "MoneyBoost": 1.25, "Price": 1250, "Range": 25, "SelfMoneyBoost": 1.5}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
 	"Jar of Pickles": {
+		"AttackShape": "aoe",
 		"Image": "rbxassetid://98177156677827",
 		"Max": 2,
 		"Offset": -2,
@@ -2747,6 +2689,7 @@
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
 	"Jester Puppet": {
+		"Ability": {"Cooldown": 10, "Kind": "Pulse", "Multi": 5},
 		"Image": "rbxassetid://112806747062575",
 		"Max": 2,
 		"NoEnemyAttack": true,
@@ -2780,6 +2723,7 @@
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
 	"Juggernaut Bonnie": {
+		"Ability": {"Cooldown": 5, "Kind": "Line", "Multi": 60, "Slow": 0.3, "SlowTime": 1.5, "Width": 3},
 		"Image": "rbxassetid://101410205353650",
 		"Max": 1,
 		"Offset": 0.4,
@@ -2813,6 +2757,7 @@
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
 	"Kronos Endo Freddy": {
+		"Ability": {"Cooldown": 20, "Duration": 2.5, "Kind": "Freeze"},
 		"Image": "rbxassetid://138634254895239",
 		"Max": 1,
 		"Offset": 0,
@@ -2829,6 +2774,7 @@
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
 	"LeBronnie": {
+		"Ability": {"Cooldown": 23, "Kind": "Nuke", "Multi": 23, "Radius": 15, "Wither": 1.23, "WitherTime": 23},
 		"Image": "rbxassetid://94059367110525",
 		"Max": 1,
 		"MaxChain": 15,
@@ -2855,34 +2801,10 @@
 		"Rarity": "Nightmare",
 		"Type": "AOE + Summon",
 		"Upgrades": [
-			{
-				"Cooldown": 0.25,
-				"Damage": 550,
-				"Price": 0,
-				"Range": 25,
-				"Unit": {"Haunted Soul": 1}
-			},
-			{
-				"Cooldown": 0.25,
-				"Damage": 800,
-				"Price": 20000,
-				"Range": 28,
-				"Unit": {"Haunted Soul": 1}
-			},
-			{
-				"Cooldown": 0.25,
-				"Damage": 950,
-				"Price": 30000,
-				"Range": 31,
-				"Unit": {"Haunted Soul": 1}
-			},
-			{
-				"Cooldown": 0.25,
-				"Damage": 1250,
-				"Price": 40000,
-				"Range": 35,
-				"Unit": {"Haunted Soul": 1}
-			}
+			{"Cooldown": 0.25, "Damage": 550, "Price": 0, "Range": 25, "SummonHealthMulti": 100, "SummonTime": 15, "Unit": {"Haunted Soul": 1}},
+			{"Cooldown": 0.25, "Damage": 800, "Price": 20000, "Range": 28, "SummonHealthMulti": 100, "SummonTime": 15, "Unit": {"Haunted Soul": 1}},
+			{"Cooldown": 0.25, "Damage": 950, "Price": 30000, "Range": 31, "SummonHealthMulti": 100, "SummonTime": 15, "Unit": {"Haunted Soul": 1}},
+			{"Cooldown": 0.25, "Damage": 1250, "Price": 40000, "Range": 35, "SummonHealthMulti": 100, "SummonTime": 15, "Unit": {"Haunted Soul": 1}}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -2925,10 +2847,10 @@
 		"Rarity": "Nightmare",
 		"Type": "Cone AOE",
 		"Upgrades": [
-			{"Cooldown": 3, "Damage": 16000, "Price": 0, "Range": 15},
-			{"Cooldown": 2.5, "Damage": 19000, "Price": 64000, "Range": 17},
-			{"Cooldown": 2, "Damage": 22000, "Price": 76000, "Range": 18},
-			{"Cooldown": 2, "Damage": 26000, "Price": 88000, "Range": 20}
+			{"CloseMulti": 2, "CloseRange": 12, "Cooldown": 3, "Damage": 16000, "Price": 0, "Range": 15},
+			{"CloseMulti": 2, "CloseRange": 12, "Cooldown": 2.5, "Damage": 19000, "Price": 64000, "Range": 17},
+			{"CloseMulti": 2, "CloseRange": 12, "Cooldown": 2, "Damage": 22000, "Price": 76000, "Range": 18},
+			{"CloseMulti": 2, "CloseRange": 12, "Cooldown": 2, "Damage": 26000, "Price": 88000, "Range": 20}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -2960,10 +2882,10 @@
 		"Rarity": "Apex",
 		"Type": "AOE Slow + Poison",
 		"Upgrades": [
-			{"Burn": 15000, "BurnTime": 1, "Cooldown": 2, "Damage": 80000, "Price": 0, "Range": 27, "Slow": 0.35, "SlowTime": 3},
-			{"Burn": 15000, "BurnTime": 1, "Cooldown": 2, "Damage": 101333, "Price": 33333, "Range": 30, "Slow": 0.35, "SlowTime": 3},
-			{"Burn": 15000, "BurnTime": 1, "Cooldown": 2, "Damage": 122667, "Price": 44444, "Range": 33, "Slow": 0.35, "SlowTime": 3},
-			{"Burn": 15000, "BurnTime": 1, "Cooldown": 2, "Damage": 160000, "Price": 55555, "Range": 40, "Slow": 0.35, "SlowTime": 3}
+			{"Burn": 15000, "BurnTime": 1, "CloseMulti": 2, "CloseRange": 10, "Cooldown": 2, "Damage": 80000, "Price": 0, "Range": 27, "Slow": 0.35, "SlowTime": 3},
+			{"Burn": 15000, "BurnTime": 1, "CloseMulti": 2, "CloseRange": 10, "Cooldown": 2, "Damage": 101333, "Price": 33333, "Range": 30, "Slow": 0.35, "SlowTime": 3},
+			{"Burn": 15000, "BurnTime": 1, "CloseMulti": 2, "CloseRange": 10, "Cooldown": 2, "Damage": 122667, "Price": 44444, "Range": 33, "Slow": 0.35, "SlowTime": 3},
+			{"Burn": 15000, "BurnTime": 1, "CloseMulti": 2, "CloseRange": 10, "Cooldown": 2, "Damage": 160000, "Price": 55555, "Range": 40, "Slow": 0.35, "SlowTime": 3}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -3036,10 +2958,10 @@
 		"Rarity": "Nightmare",
 		"Type": "Continuous Pierce",
 		"Upgrades": [
-			{"Cooldown": 4, "Damage": 5600, "Price": 0, "Range": 25},
-			{"Cooldown": 4, "Damage": 6400, "Price": 15000, "Range": 27},
-			{"Cooldown": 4, "Damage": 7000, "Price": 20000, "Range": 30},
-			{"Cooldown": 4, "Damage": 7600, "Price": 25000, "Range": 33}
+			{"Cooldown": 4, "Damage": 5600, "HitCount": 10, "HitInterval": 0.1, "Price": 0, "Range": 25},
+			{"Cooldown": 4, "Damage": 6400, "HitCount": 10, "HitInterval": 0.1, "Price": 15000, "Range": 27},
+			{"Cooldown": 4, "Damage": 7000, "HitCount": 10, "HitInterval": 0.1, "Price": 20000, "Range": 30},
+			{"Cooldown": 4, "Damage": 7600, "HitCount": 10, "HitInterval": 0.1, "Price": 25000, "Range": 33}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -3052,10 +2974,10 @@
 		"Rarity": "Secret",
 		"Type": "Cone AOE + Summon",
 		"Upgrades": [
-			{"Cooldown": 0.25, "Damage": 150, "Price": 0, "Range": 20, "SummonTime": 15, "Unit": "Mechanical Cupcake", "WalkSpeed": 15},
-			{"Cooldown": 0.25, "Damage": 175, "Price": 800, "Range": 22, "SummonTime": 15, "Unit": "Mechanical Cupcake", "WalkSpeed": 15},
-			{"Cooldown": 0.25, "Damage": 200, "Price": 1000, "Range": 24, "SummonTime": 15, "Unit": "Mechanical Cupcake", "WalkSpeed": 15},
-			{"Cooldown": 0.25, "Damage": 240, "Price": 1200, "Range": 25, "SummonTime": 15, "Unit": "Mechanical Cupcake", "WalkSpeed": 15}
+			{"Cooldown": 0.25, "Damage": 150, "Price": 0, "Range": 20, "SummonHealthMulti": 20, "SummonTime": 15, "SummonerBoost": 1.2, "Unit": "Mechanical Cupcake", "WalkSpeed": 15},
+			{"Cooldown": 0.25, "Damage": 175, "Price": 800, "Range": 22, "SummonHealthMulti": 20, "SummonTime": 15, "SummonerBoost": 1.2, "Unit": "Mechanical Cupcake", "WalkSpeed": 15},
+			{"Cooldown": 0.25, "Damage": 200, "Price": 1000, "Range": 24, "SummonHealthMulti": 20, "SummonTime": 15, "SummonerBoost": 1.2, "Unit": "Mechanical Cupcake", "WalkSpeed": 15},
+			{"Cooldown": 0.25, "Damage": 240, "Price": 1200, "Range": 25, "SummonHealthMulti": 20, "SummonTime": 15, "SummonerBoost": 1.2, "Unit": "Mechanical Cupcake", "WalkSpeed": 15}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -3077,11 +2999,13 @@
 	"Mendo": {
 		"Image": "rbxassetid://117153987968201",
 		"Max": 2,
+		"NoDirectAttack": true,
 		"NoEnemyAttack": true,
 		"Offset": 0,
 		"Passive": {"Description": "Spawns Beartraps that last forever until an enemy steps on them (300 max)", "Name": "Beartrap"},
 		"PlacePrice": 8000,
 		"Rarity": "Secret",
+		"Trap": {"Asset": "MendoTrap", "Grid": 4, "Max": 300},
 		"Type": "Trap Layer",
 		"Upgrades": [
 			{"Cooldown": 4.5, "Damage": 22500, "Price": 0, "Range": 20},
@@ -3108,6 +3032,7 @@
 	"Michael Afton": {
 		"Image": "rbxassetid://114032714827197",
 		"Max": 3,
+		"NoDirectAttack": true,
 		"NoEnemyAttack": true,
 		"Offset": 0,
 		"Passive": {
@@ -3116,6 +3041,7 @@
 		},
 		"PlacePrice": 9000,
 		"Rarity": "Nightmare",
+		"Trap": {"Asset": "MichaelTrap", "Grid": 4, "Max": 100, "Stun": 1},
 		"Type": "Trapper",
 		"Upgrades": [
 			{"Cooldown": 3, "Damage": 9000, "Price": 0, "Range": 22, "TrueStun": 1},
@@ -3255,6 +3181,7 @@
 	"Mr Hippo": {
 		"Image": "rbxassetid://73851279283098",
 		"Max": 2,
+		"NoDirectAttack": true,
 		"NoEnemyAttack": true,
 		"Offset": 0,
 		"Passive": {
@@ -3263,36 +3190,14 @@
 		},
 		"PlacePrice": 68000,
 		"Rarity": "Apex",
+		"Trap": {"Asset": "HippoTrap", "Grid": 4, "Max": 100, "Stun": 2.5},
+		"Turrets": {"Effects": {"Wither": 1.2, "WitherTime": 5}, "Max": 1},
 		"Type": "Trapper + Turret",
 		"Upgrades": [
-			{
-				"Cooldown": 5,
-				"Damage": 200000,
-				"HippoTurret1": {"Cooldown": 0.5, "Damage": 33333, "Range": 50},
-				"Price": 0,
-				"Range": 30
-			},
-			{
-				"Cooldown": 5,
-				"Damage": 266667,
-				"HippoTurret1": {"Cooldown": 0.5, "Damage": 46667, "Range": 50},
-				"Price": 75000,
-				"Range": 33
-			},
-			{
-				"Cooldown": 5,
-				"Damage": 333333,
-				"HippoTurret1": {"Cooldown": 0.5, "Damage": 60000, "Range": 50},
-				"Price": 82000,
-				"Range": 36
-			},
-			{
-				"Cooldown": 5,
-				"Damage": 400000,
-				"HippoTurret1": {"Cooldown": 0.5, "Damage": 76667, "Range": 50},
-				"Price": 91500,
-				"Range": 40
-			}
+			{"Cooldown": 5, "Damage": 200000, "HippoTurret1": {"Cooldown": 0.5, "Damage": 33333, "Range": 50}, "Price": 0, "Range": 30},
+			{"Cooldown": 5, "Damage": 266667, "HippoTurret1": {"Cooldown": 0.5, "Damage": 46667, "Range": 50}, "Price": 75000, "Range": 33},
+			{"Cooldown": 5, "Damage": 333333, "HippoTurret1": {"Cooldown": 0.5, "Damage": 60000, "Range": 50}, "Price": 82000, "Range": 36},
+			{"Cooldown": 5, "Damage": 400000, "HippoTurret1": {"Cooldown": 0.5, "Damage": 76667, "Range": 50}, "Price": 91500, "Range": 40}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -3354,10 +3259,10 @@
 		"Rarity": "Apex",
 		"Type": "AOE + Passive",
 		"Upgrades": [
-			{"Cooldown": 3, "Damage": 137143, "LargeDamage": 1.75, "Price": 0, "Range": 30},
-			{"Cooldown": 3, "Damage": 182857, "LargeDamage": 1.75, "Price": 59500, "Range": 32},
-			{"Cooldown": 3, "Damage": 210286, "LargeDamage": 1.75, "Price": 63000, "Range": 35},
-			{"Cooldown": 3, "Damage": 240000, "LargeDamage": 1.75, "Price": 70000, "Range": 40}
+			{"Cooldown": 3, "Damage": 137143, "LargeDamage": 1.75, "LargeStacks": 3, "Price": 0, "Range": 30, "StunPerStack": 0.5},
+			{"Cooldown": 3, "Damage": 182857, "LargeDamage": 1.75, "LargeStacks": 3, "Price": 59500, "Range": 32, "StunPerStack": 0.5},
+			{"Cooldown": 3, "Damage": 210286, "LargeDamage": 1.75, "LargeStacks": 3, "Price": 63000, "Range": 35, "StunPerStack": 0.5},
+			{"Cooldown": 3, "Damage": 240000, "LargeDamage": 1.75, "LargeStacks": 3, "Price": 70000, "Range": 40, "StunPerStack": 0.5}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -3577,6 +3482,7 @@
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
 	"Oceanic Ballora": {
+		"Ability": {"Cooldown": 10, "Kind": "Pulse", "Multi": 5},
 		"Image": "rbxassetid://109670372514457",
 		"Max": 1,
 		"NoEnemyAttack": true,
@@ -3587,6 +3493,7 @@
 		},
 		"PlacePrice": 35000,
 		"Rarity": "Apex",
+		"ScaleEffects": {"AtEnemies": 10, "MaxSlow": 0.7, "MaxWither": 0.2, "Time": 1},
 		"Type": "AOE + Passive",
 		"Upgrades": [
 			{"Cooldown": 2, "Damage": 87805, "Price": 0, "Range": 32},
@@ -3608,10 +3515,10 @@
 		"Rarity": "Apex",
 		"Type": "AOE + Passive",
 		"Upgrades": [
-			{"Cooldown": 0.25, "Damage": 12381, "Price": 0, "Range": 25},
-			{"Cooldown": 0.25, "Damage": 14286, "Price": 22222, "Range": 28},
-			{"Cooldown": 0.25, "Damage": 16190, "Price": 33333, "Range": 32},
-			{"Cooldown": 0.25, "Damage": 20000, "Price": 44444, "Range": 35}
+			{"Cooldown": 0.25, "Damage": 12381, "HookBossMulti": 20, "HookBossStun": 1.65, "HookCooldown": 5, "HookPullTime": 0.2, "Price": 0, "Range": 25},
+			{"Cooldown": 0.25, "Damage": 14286, "HookBossMulti": 20, "HookBossStun": 1.65, "HookCooldown": 5, "HookPullTime": 0.2, "Price": 22222, "Range": 28},
+			{"Cooldown": 0.25, "Damage": 16190, "HookBossMulti": 20, "HookBossStun": 1.65, "HookCooldown": 5, "HookPullTime": 0.2, "Price": 33333, "Range": 32},
+			{"Cooldown": 0.25, "Damage": 20000, "HookBossMulti": 20, "HookBossStun": 1.65, "HookCooldown": 5, "HookPullTime": 0.2, "Price": 44444, "Range": 35}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -3745,6 +3652,7 @@
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
 	"Overseer Foxy": {
+		"GhostProp": "LighthouseModel",
 		"Image": "rbxassetid://75863350712625",
 		"Max": 3,
 		"NoEnemyAttack": true,
@@ -3754,10 +3662,10 @@
 		"Rarity": "Nightmare",
 		"Type": "Splash Slow + Passive",
 		"Upgrades": [
-			{"Cooldown": 0.7, "Damage": 1500, "Price": 0, "Range": 25},
-			{"Cooldown": 0.65, "Damage": 1800, "Price": 8000, "Range": 27},
-			{"Cooldown": 0.6, "Damage": 2300, "Price": 12000, "Range": 28},
-			{"Cooldown": 0.5, "Damage": 2750, "Price": 16000, "Range": 33}
+			{"AuraSlow": 0.5, "AuraSlowTime": 1, "Cooldown": 0.7, "Damage": 1500, "Price": 0, "Range": 25, "Slow": 0.35, "SlowTime": 1},
+			{"AuraSlow": 0.5, "AuraSlowTime": 1, "Cooldown": 0.65, "Damage": 1800, "Price": 8000, "Range": 27, "Slow": 0.35, "SlowTime": 1},
+			{"AuraSlow": 0.5, "AuraSlowTime": 1, "Cooldown": 0.6, "Damage": 2300, "Price": 12000, "Range": 28, "Slow": 0.35, "SlowTime": 1},
+			{"AuraSlow": 0.5, "AuraSlowTime": 1, "Cooldown": 0.5, "Damage": 2750, "Price": 16000, "Range": 33, "Slow": 0.35, "SlowTime": 1}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -3829,6 +3737,7 @@
 		},
 		"PlacePrice": 30000,
 		"Rarity": "Nightmare",
+		"TeamBoost": {"Bonus": 0.3, "Match": ["trap", "Dino", "saurus", "zilla", "Triceratops", "Fossilized", "Sabertooth"], "ShinyBonus": 0.625},
 		"Type": "Splash + Booster",
 		"Upgrades": [
 			{"Cooldown": 2, "CooldownBoost": 0.85, "Damage": 4000, "Price": 0, "Range": 20},
@@ -4099,10 +4008,10 @@
 		"Rarity": "Apex",
 		"Type": "Nuke Stun + Passive",
 		"Upgrades": [
-			{"Cooldown": 4, "Damage": 178286, "Price": 0, "Range": 25, "Slow": 0, "SlowTime": 0.75},
-			{"Cooldown": 3.8, "Damage": 210286, "Price": 80000, "Range": 28, "Slow": 0, "SlowTime": 0.75},
-			{"Cooldown": 3.7, "Damage": 251429, "Price": 90000, "Range": 32, "Slow": 0, "SlowTime": 0.75},
-			{"Cooldown": 3.6, "Damage": 288000, "Price": 100000, "Range": 35, "Slow": 0, "SlowTime": 0.75}
+			{"Cooldown": 4, "Damage": 178286, "Execute": 0.25, "ExecuteLarge": 0.125, "Price": 0, "Range": 25, "Slow": 0, "SlowTime": 0.75},
+			{"Cooldown": 3.8, "Damage": 210286, "Execute": 0.25, "ExecuteLarge": 0.125, "Price": 80000, "Range": 28, "Slow": 0, "SlowTime": 0.75},
+			{"Cooldown": 3.7, "Damage": 251429, "Execute": 0.25, "ExecuteLarge": 0.125, "Price": 90000, "Range": 32, "Slow": 0, "SlowTime": 0.75},
+			{"Cooldown": 3.6, "Damage": 288000, "Execute": 0.25, "ExecuteLarge": 0.125, "Price": 100000, "Range": 35, "Slow": 0, "SlowTime": 0.75}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -4150,10 +4059,10 @@
 		"Rarity": "Nightmare",
 		"Type": "Pierce + Summon",
 		"Upgrades": [
-			{"Cooldown": 2.2, "Damage": 14000, "Price": 0, "Range": 25, "SummonTime": 15, "Unit": "Porcelain Cupcake Doll"},
-			{"Cooldown": 2.2, "Damage": 20000, "Price": 28000, "Range": 28, "SummonTime": 15, "Unit": "Porcelain Cupcake Doll"},
-			{"Cooldown": 2.1, "Damage": 26000, "Price": 32000, "Range": 32, "SummonTime": 15, "Unit": "Porcelain Cupcake Doll"},
-			{"Cooldown": 2, "Damage": 30000, "Price": 36000, "Range": 35, "SummonTime": 15, "Unit": "Porcelain Cupcake Doll"}
+			{"Cooldown": 2.2, "Damage": 14000, "Price": 0, "Range": 25, "SummonDamageMulti": 10, "SummonHealthMulti": 10, "SummonTime": 15, "SummonerBoost": 1.3, "Unit": "Porcelain Cupcake Doll"},
+			{"Cooldown": 2.2, "Damage": 20000, "Price": 28000, "Range": 28, "SummonDamageMulti": 10, "SummonHealthMulti": 10, "SummonTime": 15, "SummonerBoost": 1.3, "Unit": "Porcelain Cupcake Doll"},
+			{"Cooldown": 2.1, "Damage": 26000, "Price": 32000, "Range": 32, "SummonDamageMulti": 10, "SummonHealthMulti": 10, "SummonTime": 15, "SummonerBoost": 1.3, "Unit": "Porcelain Cupcake Doll"},
+			{"Cooldown": 2, "Damage": 30000, "Price": 36000, "Range": 35, "SummonDamageMulti": 10, "SummonHealthMulti": 10, "SummonTime": 15, "SummonerBoost": 1.3, "Unit": "Porcelain Cupcake Doll"}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -4240,39 +4149,14 @@
 		"Passive": {"Description": "Spawns turrets that have 75 -> 200 DPS each", "Name": "Animatronic Engineer"},
 		"PlacePrice": 600,
 		"Rarity": "Secret",
+		"Turrets": {"Radius": 5},
 		"Type": "Turret Spawner",
 		"Upgrades": [
 			{"Cooldown": 1, "Damage": 600, "Price": 0, "Range": 20},
-			{
-				"Cooldown": 1,
-				"Damage": 700,
-				"Price": 800,
-				"Range": 22,
-				"Turret1": {"Cooldown": 0.1, "Damage": 7.5, "Range": 30}
-			},
-			{
-				"Cooldown": 1,
-				"Damage": 800,
-				"Price": 1000,
-				"Range": 25,
-				"Turret1": {"Cooldown": 0.1, "Damage": 10, "Range": 30}
-			},
-			{
-				"Cooldown": 1,
-				"Damage": 900,
-				"Price": 1200,
-				"Range": 27,
-				"Turret1": {"Cooldown": 0.1, "Damage": 15, "Range": 30},
-				"Turret2": {"Cooldown": 0.1, "Damage": 15, "Range": 30}
-			},
-			{
-				"Cooldown": 1,
-				"Damage": 1000,
-				"Price": 1400,
-				"Range": 30,
-				"Turret1": {"Cooldown": 0.1, "Damage": 20, "Range": 30},
-				"Turret2": {"Cooldown": 0.1, "Damage": 20, "Range": 30}
-			}
+			{"Cooldown": 1, "Damage": 700, "Price": 800, "Range": 22, "Turret1": {"Cooldown": 0.1, "Damage": 7.5, "Range": 30}},
+			{"Cooldown": 1, "Damage": 800, "Price": 1000, "Range": 25, "Turret1": {"Cooldown": 0.1, "Damage": 10, "Range": 30}},
+			{"Cooldown": 1, "Damage": 900, "Price": 1200, "Range": 27, "Turret1": {"Cooldown": 0.1, "Damage": 15, "Range": 30}, "Turret2": {"Cooldown": 0.1, "Damage": 15, "Range": 30}},
+			{"Cooldown": 1, "Damage": 1000, "Price": 1400, "Range": 30, "Turret1": {"Cooldown": 0.1, "Damage": 20, "Range": 30}, "Turret2": {"Cooldown": 0.1, "Damage": 20, "Range": 30}}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -4283,6 +4167,7 @@
 		"Passive": {"Description": "The first unit on your team gets an extra placement", "Name": "Joker"},
 		"PlacePrice": 60000,
 		"Rarity": "Apex",
+		"SlotPlacement": {"Amount": 1, "Slot": 1},
 		"Type": "Pierce + Passive",
 		"Upgrades": [
 			{"Cooldown": 3, "Damage": 142857, "Price": 0, "Range": 28},
@@ -4301,10 +4186,10 @@
 		"Rarity": "Nightmare",
 		"Type": "AOE",
 		"Upgrades": [
-			{"Cooldown": 0.25, "Damage": 1900, "Price": 0, "Range": 25},
-			{"Cooldown": 0.25, "Damage": 2300, "Price": 78000, "Range": 27},
-			{"Cooldown": 0.25, "Damage": 2700, "Price": 80000, "Range": 29},
-			{"Cooldown": 0.25, "Damage": 3125, "Price": 82000, "Range": 33}
+			{"Cooldown": 0.25, "Damage": 1900, "PerEnemyBonus": 0.05, "Price": 0, "Range": 25},
+			{"Cooldown": 0.25, "Damage": 2300, "PerEnemyBonus": 0.05, "Price": 78000, "Range": 27},
+			{"Cooldown": 0.25, "Damage": 2700, "PerEnemyBonus": 0.05, "Price": 80000, "Range": 29},
+			{"Cooldown": 0.25, "Damage": 3125, "PerEnemyBonus": 0.05, "Price": 82000, "Range": 33}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -4782,6 +4667,7 @@
 		"Passive": {"Description": "Shadow of Afton deals +50% damage if another Springtrap is on the same team (Icetrap, Clowntrap, etc)", "Name": "Combined Agony"},
 		"PlacePrice": 14500,
 		"Rarity": "Nightmare",
+		"Synergy": {"Bonus": 0.5, "Match": ["trap"]},
 		"Type": "Cone AOE + Passive",
 		"Upgrades": [
 			{"Cooldown": 0.2, "Damage": 800, "Price": 0, "Range": 22},
@@ -4815,10 +4701,10 @@
 		"Rarity": "Secret",
 		"Type": "Cone AOE",
 		"Upgrades": [
-			{"Cooldown": 2, "Damage": 900, "Price": 0, "Range": 10},
-			{"Cooldown": 2, "Damage": 1100, "Price": 3000, "Range": 12},
-			{"Cooldown": 1.5, "Damage": 1300, "Price": 4000, "Range": 15},
-			{"Cooldown": 1.5, "Damage": 1500, "Price": 5000, "Range": 15}
+			{"Cooldown": 2, "Damage": 900, "EveryNth": 4, "NthMulti": 2, "Price": 0, "Range": 10},
+			{"Cooldown": 2, "Damage": 1100, "EveryNth": 4, "NthMulti": 2, "Price": 3000, "Range": 12},
+			{"Cooldown": 1.5, "Damage": 1300, "EveryNth": 4, "NthMulti": 2, "Price": 4000, "Range": 15},
+			{"Cooldown": 1.5, "Damage": 1500, "EveryNth": 4, "NthMulti": 2, "Price": 5000, "Range": 15}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -4860,6 +4746,7 @@
 		"Passive": {"Description": "All puppets on the same team deal +50% damage including herself. +35% Range to all units (70% Shiny).", "Name": "Lovestruck"},
 		"PlacePrice": 20000,
 		"Rarity": "Nightmare",
+		"TeamBoost": {"Bonus": 0.5, "IncludeSelf": true, "Match": ["Puppet", "Marionette"]},
 		"Type": "Splash + Passive",
 		"Upgrades": [
 			{"Cooldown": 2.5, "Damage": 15000, "Price": 0, "Range": 25, "RangeBoost": 1.35, "Slow": 0.7, "SlowTime": 1},
@@ -4882,10 +4769,10 @@
 		"Rarity": "Forgotten",
 		"Type": "Chain",
 		"Upgrades": [
-			{"Cooldown": 1, "Damage": 50000, "Price": 0, "Range": 30},
-			{"Cooldown": 1, "Damage": 74000, "Price": 64323, "Range": 33},
-			{"Cooldown": 1, "Damage": 88000, "Price": 78567, "Range": 36},
-			{"Cooldown": 1, "Damage": 100000, "Price": 95873, "Range": 40}
+			{"BaseHpLostBonus": 0.005, "Cooldown": 1, "Damage": 50000, "KillBonus": 0.0085, "KillBonusCap": 0.7055, "Price": 0, "Range": 30},
+			{"BaseHpLostBonus": 0.005, "Cooldown": 1, "Damage": 74000, "KillBonus": 0.0085, "KillBonusCap": 0.7055, "Price": 64323, "Range": 33},
+			{"BaseHpLostBonus": 0.005, "Cooldown": 1, "Damage": 88000, "KillBonus": 0.0085, "KillBonusCap": 0.7055, "Price": 78567, "Range": 36},
+			{"BaseHpLostBonus": 0.005, "Cooldown": 1, "Damage": 100000, "KillBonus": 0.0085, "KillBonusCap": 0.7055, "Price": 95873, "Range": 40}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -4915,12 +4802,13 @@
 		},
 		"PlacePrice": 55000,
 		"Rarity": "Apex",
+		"Synergy": {"Bonus": 0.25, "Match": ["=Astral Bonnie", "=Planet Buster Scott"]},
 		"Type": "Pierce + Summon",
 		"Upgrades": [
-			{"Bleed": 0.6, "BleedTime": 2, "Cooldown": 2, "Damage": 83215, "Health": 500, "Price": 0, "Range": 35, "Unit": "Clone Guy", "WalkSpeed": 9},
-			{"Bleed": 0.6, "BleedTime": 2, "Cooldown": 2, "Damage": 112010, "Health": 500, "Price": 70000, "Range": 38, "Unit": "Clone Guy", "WalkSpeed": 9},
-			{"Bleed": 0.6, "BleedTime": 2, "Cooldown": 2, "Damage": 131206, "Health": 500, "Price": 85000, "Range": 41, "Unit": "Clone Guy", "WalkSpeed": 9},
-			{"Bleed": 0.6, "BleedTime": 2, "Cooldown": 2, "Damage": 160000, "Health": 500, "Price": 100000, "Range": 45, "Unit": "Clone Guy", "WalkSpeed": 9}
+			{"Bleed": 0.6, "BleedTime": 2, "Cooldown": 2, "Damage": 83215, "Health": 500, "Price": 0, "Range": 35, "SummonHealthMulti": 30, "SummonTime": 13, "Unit": "Clone Guy", "WalkSpeed": 9},
+			{"Bleed": 0.6, "BleedTime": 2, "Cooldown": 2, "Damage": 112010, "Health": 500, "Price": 70000, "Range": 38, "SummonHealthMulti": 30, "SummonTime": 13, "Unit": "Clone Guy", "WalkSpeed": 9},
+			{"Bleed": 0.6, "BleedTime": 2, "Cooldown": 2, "Damage": 131206, "Health": 500, "Price": 85000, "Range": 41, "SummonHealthMulti": 30, "SummonTime": 13, "Unit": "Clone Guy", "WalkSpeed": 9},
+			{"Bleed": 0.6, "BleedTime": 2, "Cooldown": 2, "Damage": 160000, "Health": 500, "Price": 100000, "Range": 45, "SummonHealthMulti": 30, "SummonTime": 13, "Unit": "Clone Guy", "WalkSpeed": 9}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -4970,6 +4858,7 @@
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
 	"Star Spangled Orville": {
+		"Ability": {"BurnMulti": 15, "BurnTime": 3, "Cooldown": 15, "Kind": "Pulse", "Multi": 0},
 		"Image": "rbxassetid://127898009659800",
 		"Max": 2,
 		"Offset": -1.5,
@@ -4999,6 +4888,8 @@
 		},
 		"PlacePrice": 32000,
 		"Rarity": "Nightmare",
+		"Synergy": {"Bonus": 0.5, "Match": ["=Apollo's Sun", "=Apollo's Moon", "=Heatwave Sun", "=Moondrop", "=Sunshine", "=Eclipse"]},
+		"TeamBoost": {"Bonus": 0.5, "Match": ["=Apollo's Sun", "=Apollo's Moon", "=Heatwave Sun", "=Moondrop", "=Sunshine", "=Eclipse"]},
 		"Type": "Pierce + Passive",
 		"Upgrades": [
 			{"Cooldown": 2, "Damage": 10500, "Price": 0, "Range": 22, "RangeBoost": 1.35},
@@ -5209,10 +5100,10 @@
 		"Rarity": "Ultimate",
 		"Type": "AOE + Passive",
 		"Upgrades": [
-			{"Cooldown": 0.2, "Damage": 24762, "Price": 0, "Range": 30},
-			{"Cooldown": 0.2, "Damage": 28571, "Price": 22222, "Range": 34},
-			{"Cooldown": 0.2, "Damage": 32381, "Price": 33333, "Range": 38},
-			{"Cooldown": 0.2, "Damage": 40000, "Price": 44444, "Range": 42}
+			{"Cooldown": 0.2, "Damage": 24762, "HookBossMulti": 20, "HookBossStun": 1.65, "HookCooldown": 5, "HookPullTime": 0.2, "Price": 0, "Range": 30},
+			{"Cooldown": 0.2, "Damage": 28571, "HookBossMulti": 20, "HookBossStun": 1.65, "HookCooldown": 5, "HookPullTime": 0.2, "Price": 22222, "Range": 34},
+			{"Cooldown": 0.2, "Damage": 32381, "HookBossMulti": 20, "HookBossStun": 1.65, "HookCooldown": 5, "HookPullTime": 0.2, "Price": 33333, "Range": 38},
+			{"Cooldown": 0.2, "Damage": 40000, "HookBossMulti": 20, "HookBossStun": 1.65, "HookCooldown": 5, "HookPullTime": 0.2, "Price": 44444, "Range": 42}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -5226,6 +5117,8 @@
 		},
 		"PlacePrice": 45000,
 		"Rarity": "Nightmare",
+		"SlotBonus": 1.5,
+		"SlotPlacement": {"Amount": -1, "Slot": 6},
 		"Type": "AOE + Passive",
 		"Upgrades": [
 			{"Cooldown": 3, "Damage": 60000, "Price": 0, "Range": 30},
@@ -5255,6 +5148,7 @@
 	"The Glitched": {
 		"Image": "rbxassetid://103032877502508",
 		"Max": 1,
+		"MegaVirus": {"MarkExecute": 0.2, "Marks": 5, "TriggerBonus": 6.52, "TriggerExecute": 0.45, "TriggerExecuteLarge": 0.15, "TriggerStun": 2.8},
 		"Offset": 0.3,
 		"Passive": {
 			"Description": "Attacks apply Mega Virus marking up to 5 enemies causing 20% Auto Execute. When a marked enemy is hit again, Mega Virus triggers dealing +652% damage, 2.8s True Stun and 45% Auto Execute (15% to Bosses/Imps).",
@@ -5278,6 +5172,7 @@
 		"Passive": {"Description": "This unit gains a +25% damage bonus when paired with Tarnished Spring Bonnie.", "Name": "The Prophecy"},
 		"PlacePrice": 60000,
 		"Rarity": "Nightmare",
+		"Synergy": {"Bonus": 0.25, "Match": ["=Tarnished Spring Bonnie"]},
 		"Type": "Pierce Spread",
 		"Upgrades": [
 			{"Cooldown": 3, "Damage": 57000, "Price": 0, "Range": 30},
@@ -5346,10 +5241,10 @@
 		"Rarity": "Apex",
 		"Type": "AOE + Passive",
 		"Upgrades": [
-			{"Cooldown": 3, "Damage": 137143, "LargeDamage": 1.7, "Price": 0, "Range": 30},
-			{"Cooldown": 3, "Damage": 182857, "LargeDamage": 1.7, "Price": 85000, "Range": 32},
-			{"Cooldown": 3, "Damage": 210286, "LargeDamage": 1.7, "Price": 90000, "Range": 35},
-			{"Cooldown": 3, "Damage": 240000, "LargeDamage": 1.7, "Price": 100000, "Range": 40}
+			{"Cooldown": 3, "Damage": 137143, "LargeDamage": 1.7, "LargeStacks": 3, "Price": 0, "Range": 30, "StunPerStack": 0.5},
+			{"Cooldown": 3, "Damage": 182857, "LargeDamage": 1.7, "LargeStacks": 3, "Price": 85000, "Range": 32, "StunPerStack": 0.5},
+			{"Cooldown": 3, "Damage": 210286, "LargeDamage": 1.7, "LargeStacks": 3, "Price": 90000, "Range": 35, "StunPerStack": 0.5},
+			{"Cooldown": 3, "Damage": 240000, "LargeDamage": 1.7, "LargeStacks": 3, "Price": 100000, "Range": 40, "StunPerStack": 0.5}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -5365,10 +5260,10 @@
 		"Rarity": "Apex",
 		"Type": "Pierce Spread + Passive",
 		"Upgrades": [
-			{"Burn": 17500, "BurnTime": 1, "Cooldown": 3, "Damage": 140000, "Price": 0, "Range": 30, "ShinyWither": 1.25, "Wither": 1.25, "WitherTime": 2.5},
-			{"Burn": 21250, "BurnTime": 1, "Cooldown": 3, "Damage": 170000, "Price": 40000, "Range": 34, "ShinyWither": 1.25, "Wither": 1.25, "WitherTime": 2.5},
-			{"Burn": 25000, "BurnTime": 1, "Cooldown": 3, "Damage": 200000, "Price": 55000, "Range": 37, "ShinyWither": 1.25, "Wither": 1.25, "WitherTime": 2.5},
-			{"Burn": 30000, "BurnTime": 1, "Cooldown": 3, "Damage": 240000, "Price": 70000, "Range": 40, "ShinyWither": 1.25, "Wither": 1.25, "WitherTime": 2.5}
+			{"Burn": 17500, "BurnTime": 1, "Cooldown": 3, "Damage": 140000, "EveryNth": 5, "NthPercentHP": 0.01, "NthPercentHPLarge": 0.0025, "Price": 0, "Range": 30, "ShinyWither": 1.25, "Wither": 1.25, "WitherTime": 2.5},
+			{"Burn": 21250, "BurnTime": 1, "Cooldown": 3, "Damage": 170000, "EveryNth": 5, "NthPercentHP": 0.01, "NthPercentHPLarge": 0.0025, "Price": 40000, "Range": 34, "ShinyWither": 1.25, "Wither": 1.25, "WitherTime": 2.5},
+			{"Burn": 25000, "BurnTime": 1, "Cooldown": 3, "Damage": 200000, "EveryNth": 5, "NthPercentHP": 0.01, "NthPercentHPLarge": 0.0025, "Price": 55000, "Range": 37, "ShinyWither": 1.25, "Wither": 1.25, "WitherTime": 2.5},
+			{"Burn": 30000, "BurnTime": 1, "Cooldown": 3, "Damage": 240000, "EveryNth": 5, "NthPercentHP": 0.01, "NthPercentHPLarge": 0.0025, "Price": 70000, "Range": 40, "ShinyWither": 1.25, "Wither": 1.25, "WitherTime": 2.5}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -5425,14 +5320,15 @@
 		"Rarity": "Nightmare",
 		"Type": "Slash",
 		"Upgrades": [
-			{"Cooldown": 1, "Damage": 1111, "Price": 0, "Range": 22},
-			{"Cooldown": 0.7, "Damage": 1616, "Price": 37373, "Range": 25},
-			{"Cooldown": 0.5, "Damage": 2424, "Price": 43434, "Range": 29},
-			{"Cooldown": 0.33, "Damage": 3333, "Price": 48333, "Range": 33}
+			{"Cooldown": 1, "Damage": 1111, "EveryNth": 3, "NthMulti": 1.33, "Price": 0, "Range": 22},
+			{"Cooldown": 0.7, "Damage": 1616, "EveryNth": 3, "NthMulti": 1.33, "Price": 37373, "Range": 25},
+			{"Cooldown": 0.5, "Damage": 2424, "EveryNth": 3, "NthMulti": 1.33, "Price": 43434, "Range": 29},
+			{"Cooldown": 0.33, "Damage": 3333, "EveryNth": 3, "NthMulti": 1.33, "Price": 48333, "Range": 33}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
 	"Tropic Terror Duo": {
+		"Ability": {"BurnMulti": 0.25, "BurnTime": 3, "Cooldown": 7, "Duration": 3, "Kind": "Zone", "Multi": 2, "Slow": 0.3, "SlowTime": 3, "Tick": 0.5},
 		"Image": "rbxassetid://99621129596373",
 		"Max": 1,
 		"Offset": 0.5,
@@ -5535,6 +5431,7 @@
 		"Passive": {"Description": "Enemies hit are slowed by 65%, deal +50% Damage if on the same team a Springtrap unit.", "Name": "Afton's Agony"},
 		"PlacePrice": 6000,
 		"Rarity": "Nightmare",
+		"Synergy": {"Bonus": 0.5, "Match": ["trap"]},
 		"Type": "Pierce Spread + Slow",
 		"Upgrades": [
 			{"Cooldown": 1.5, "Damage": 8000, "Price": 0, "Range": 25, "Slow": 0.35, "SlowTime": 2},
@@ -5654,6 +5551,7 @@
 		"Passive": {"Description": "Gives a +30% Damage Boost to all Circus Baby's on the team.", "Name": "Circus Boost"},
 		"PlacePrice": 38000,
 		"Rarity": "Nightmare",
+		"TeamBoost": {"Bonus": 0.3, "Match": ["=Circus Baby"]},
 		"Type": "Cone AOE",
 		"Upgrades": [
 			{"Cooldown": 3, "Damage": 32000, "Price": 0, "Range": 28},
