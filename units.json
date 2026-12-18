@@ -3444,10 +3444,10 @@
 		"Rarity": "Nightmare",
 		"Type": "AOE Poison",
 		"Upgrades": [
-			{"Cooldown": 3, "Damage": 17500, "Poison": 35000, "PoisonTime": 8, "Price": 0, "Range": 25},
-			{"Cooldown": 3, "Damage": 20000, "Poison": 40000, "PoisonTime": 8, "Price": 20000, "Range": 27},
-			{"Cooldown": 3, "Damage": 22500, "Poison": 45000, "PoisonTime": 8, "Price": 25000, "Range": 29},
-			{"Cooldown": 3, "Damage": 25000, "Poison": 50000, "PoisonTime": 8, "Price": 30000, "Range": 32}
+			{"Cooldown": 2, "Damage": 17500, "Poison": 35000, "PoisonTime": 8, "Price": 0, "Range": 25},
+			{"Cooldown": 1.7, "Damage": 20000, "Poison": 40000, "PoisonTime": 8, "Price": 20000, "Range": 27},
+			{"Cooldown": 1.4, "Damage": 22500, "Poison": 45000, "PoisonTime": 8, "Price": 25000, "Range": 29},
+			{"Cooldown": 1.2, "Damage": 25000, "Poison": 50000, "PoisonTime": 8, "Price": 30000, "Range": 32}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
