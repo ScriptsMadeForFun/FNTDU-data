@@ -43,9 +43,9 @@
 		"Type": "Pierce Spread",
 		"Upgrades": [
 			{"Bleed": 0.4, "BleedTime": 2, "Cooldown": 2, "Damage": 18000, "Price": 0, "Range": 25, "ShinyWither": 1.15, "Wither": 1.15, "WitherTime": 2},
-			{"Bleed": 0.4, "BleedTime": 2, "Cooldown": 2, "Damage": 22000, "Price": 77000, "Range": 27, "ShinyWither": 1.15, "Wither": 1.15, "WitherTime": 2},
-			{"Bleed": 0.4, "BleedTime": 2, "Cooldown": 2, "Damage": 26000, "Price": 88000, "Range": 31, "ShinyWither": 1.15, "Wither": 1.15, "WitherTime": 2},
-			{"Bleed": 0.4, "BleedTime": 2, "Cooldown": 2, "Damage": 30000, "Price": 99000, "Range": 35, "ShinyWither": 1.15, "Wither": 1.15, "WitherTime": 2}
+			{"Bleed": 0.4, "BleedTime": 2, "Cooldown": 1.8, "Damage": 22000, "Price": 77000, "Range": 27, "ShinyWither": 1.15, "Wither": 1.15, "WitherTime": 2},
+			{"Bleed": 0.4, "BleedTime": 2, "Cooldown": 1.6, "Damage": 26000, "Price": 88000, "Range": 31, "ShinyWither": 1.15, "Wither": 1.15, "WitherTime": 2},
+			{"Bleed": 0.4, "BleedTime": 2, "Cooldown": 1.5, "Damage": 30000, "Price": 99000, "Range": 35, "ShinyWither": 1.15, "Wither": 1.15, "WitherTime": 2}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
@@ -4871,10 +4871,10 @@
 		"Rarity": "Nightmare",
 		"Type": "Pierce",
 		"Upgrades": [
-			{"Cooldown": 1, "Damage": 1000, "Price": 0, "Range": 20},
-			{"Cooldown": 0.95, "Damage": 1200, "Price": 30000, "Range": 22},
-			{"Cooldown": 0.9, "Damage": 1400, "Price": 40000, "Range": 25},
-			{"Cooldown": 0.8, "Damage": 1800, "Price": 50000, "Range": 30}
+			{"Cooldown": 1, "Damage": 10000, "Price": 0, "Range": 20},
+			{"Cooldown": 0.95, "Damage": 12000, "Price": 30000, "Range": 22},
+			{"Cooldown": 0.9, "Damage": 14000, "Price": 40000, "Range": 25},
+			{"Cooldown": 0.8, "Damage": 18000, "Price": 50000, "Range": 30}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
