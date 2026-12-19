@@ -1531,6 +1531,27 @@
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
+	"Eternal Eve Freddy": {
+		"Ability": {"Animation": "Special", "Cooldown": 40, "Duration": 10, "Kind": "Freeze"},
+		"Image": "rbxassetid://16052119045",
+		"Max": 1,
+		"Offset": 0,
+		"Passive": {
+			"Description": "Attacks stun enemies for 0.5-1 seconds. All enemies in range are slowed by 65%. Every 40 seconds freezes all enemies on the map for 10 seconds.",
+			"Name": "Frost"
+		},
+		"PlacePrice": 60000,
+		"Rarity": "Ultimate",
+		"Type": "Splash Stun + Passive",
+		"Upgrades": [
+			{"AuraSlow": 0.35, "AuraSlowTime": 4.5, "Cooldown": 4, "Damage": 50000, "Price": 0, "Range": 30, "Slow": 0, "SlowTime": 0.5},
+			{"AuraSlow": 0.35, "AuraSlowTime": 4.1, "Cooldown": 3.6, "Damage": 90000, "Price": 60000, "Range": 34, "Slow": 0, "SlowTime": 0.6},
+			{"AuraSlow": 0.35, "AuraSlowTime": 3.7, "Cooldown": 3.2, "Damage": 140000, "Price": 75000, "Range": 37, "Slow": 0, "SlowTime": 0.75},
+			{"AuraSlow": 0.35, "AuraSlowTime": 3.3, "Cooldown": 2.8, "Damage": 190000, "Price": 90000, "Range": 41, "Slow": 0, "SlowTime": 0.85},
+			{"AuraSlow": 0.35, "AuraSlowTime": 3, "Cooldown": 2.5, "Damage": 250000, "Price": 110000, "Range": 45, "Slow": 0, "SlowTime": 1}
+		],
+		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
+	},
 	"Exotic Butters": {
 		"Image": "rbxassetid://91688843147628",
 		"Max": 1,
