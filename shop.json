@@ -88,12 +88,12 @@
 		},
 		"Prices": {"Apex": 500000, "Epic": 1000, "Forgotten": 1000000, "Mythic": 5000, "Nightmare": 25000, "Rare": 500, "Secret": 15000, "Uncommon": 250},
 		"Slots": [
-			{"Kind": "Present", "Limit": 15, "Name": "Corrupted", "Price": 1000},
+			{"Kind": "Present", "Limit": 15, "Name": "Corrupted", "Price": 20000},
 			{
 				"Kind": "Tower",
 				"Limit": 1,
 				"Pool": ["Abyssal Foxy", "Flipside Freddy", "Into the Pool", "Overclocked Puppeteer", "The King", "ITP Springbonnie", "Carnie", "Sun Guardian Freddy"],
-				"Price": 25000
+				"Price": 50000
 			}
 		],
 		"UnlimitedPresentMerchant": {
