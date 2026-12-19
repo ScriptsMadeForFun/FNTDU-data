@@ -99,8 +99,8 @@
 		"UnlimitedPresentMerchant": {
 			"Pool": ["AFKPresent", "PVPPresent1", "PVPPresent2", "Endless1", "BlightedPresent", "Glitched", "PiratePresent", "TitanicPresent", "GaiaPresent"],
 			"PresentLimits": {"GaiaPresent": 200},
-			"PresentPrices": {"GaiaPresent": 25000},
-			"Price": 1000,
+			"PresentPrices": {"GaiaPresent": 40000},
+			"Price": 10000,
 			"Slots": 4
 		}
 	}
