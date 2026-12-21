@@ -1,17 +1,33 @@
 {
-	"Order": ["Developer", "Admin", "Owner"],
+	"Order": ["Owner", "Developer", "Manager", "Mod", "Tester", "ContentCreator", "Member"],
 	"Titles": {
-		"Admin": {
-			"Color": [0, 200, 255],
-			"Text": "ADMIN"
+		"ContentCreator": {
+			"Color": [200, 13, 16],
+			"Text": "CONTENT CREATOR"
 		},
 		"Developer": {
 			"Color": [255, 10, 14],
 			"Text": "DEVELOPER"
 		},
+		"Manager": {
+			"Color": [53, 201, 255],
+			"Text": "MANAGER"
+		},
+		"Member": {
+			"Color": [239, 180, 255],
+			"Text": "MEMBER"
+		},
+		"Mod": {
+			"Color": [53, 201, 255],
+			"Text": "MOD"
+		},
 		"Owner": {
 			"Color": [255, 215, 0],
 			"Text": "OWNER"
+		},
+		"Tester": {
+			"Color": [66, 179, 255],
+			"Text": "TESTER"
 		}
 	}
 }
