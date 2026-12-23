@@ -11,7 +11,6 @@
 		"Usable": false
 	},
 	"CandyCane": {"Description": "Crafting Item", "Image": "rbxassetid://125912739367220", "Name": "Candy Cane", "Rarity": "Secret", "Usable": false},
-	"DoubleSpeed": {"Description": "Grants access to 2x game speed", "Image": "rbxassetid://101396548436313", "Name": "2x Game Speed", "Rarity": "Nightmare", "Usable": true},
 	"EpicRemnant": {"Description": "Make any epic unit shiny", "Image": "rbxassetid://17628866369", "Name": "Epic Remnant", "Rarity": "Epic", "Usable": true},
 	"EternalGlass": {"Description": "Crafting Item", "Image": "rbxassetid://138091177867527", "Name": "Eternal Glass", "Rarity": "Rare", "Usable": false},
 	"EventPass": {
