@@ -32,7 +32,6 @@
 		"PresentMerchant": {
 			"Exclude": {
 				"AFKPresent": true,
-				"AlienHelpy": true,
 				"America": true,
 				"ApexPack": true,
 				"ApexPresent": true,
