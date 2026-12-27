@@ -1,6 +1,10 @@
 {
-	"Order": ["Owner", "Developer", "Manager", "Mod", "Tester", "ContentCreator", "Member"],
+	"Order": ["Owner", "Developer", "Manager", "CommunityManager", "Mod", "Tester", "ContentCreator", "Member"],
 	"Titles": {
+		"CommunityManager": {
+			"Color": [53, 201, 255],
+			"Text": "COMMUNITY MANAGER"
+		},
 		"ContentCreator": {
 			"Color": [200, 13, 16],
 			"Text": "CONTENT CREATOR"

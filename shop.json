@@ -19,6 +19,11 @@
 	"shop": {
 		"ApexPackPrice": 15000,
 		"Chances": {"Epic": 15, "Mythic": 4, "Rare": 40, "Secret": 1, "Uncommon": 40},
+		"ExclusivePresentStand": {
+			"Present": "ExclusivePack9",
+			"Price": 15000,
+			"Quantities": [1, 3, 8]
+		},
 		"PhantomPresentStand": {
 			"Present": "ExclusivePack2",
 			"Price": 1000,

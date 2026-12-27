@@ -51,13 +51,13 @@
 		},
 		"ApexPresent": {
 			"Chances": {
-				"Astral Bonnie": 20,
+				"Astral Bonnie": 22,
 				"Gravelord Foxy": 15,
-				"Neo Titan Freddy": 10,
 				"Oceanic Ballora": 14,
-				"Old Man Consequences": 20,
+				"Old Man Consequences": 22,
 				"Teal Old Man Consequences": 1,
-				"Toxic Springtrap": 20
+				"Glitchtrap": 4,
+				"Toxic Springtrap": 22
 			},
 			"Image": "rbxassetid://16767509702",
 			"Name": "Apex Present",
