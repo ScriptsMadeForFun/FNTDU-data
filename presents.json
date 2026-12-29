@@ -51,13 +51,12 @@
 		},
 		"ApexPresent": {
 			"Chances": {
-				"Astral Bonnie": 22,
-				"Gravelord Foxy": 16,
-				"Oceanic Ballora": 15,
-				"Old Man Consequences": 22,
-				"Teal Old Man Consequences": 1,
-				"Glitchtrap": 2,
-				"Toxic Springtrap": 22
+				"Titan Crusher Freddy": 27,
+				"Speed Dial": 27,
+				"Kronos Endo Freddy": 26,
+				"Gravelord Foxy": 15.5,
+				"Glitchtrap": 4,
+				"Clockwork Marionette": 0.5
 			},
 			"Image": "rbxassetid://16767509702",
 			"Name": "Apex Present",
