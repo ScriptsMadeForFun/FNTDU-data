@@ -1680,16 +1680,16 @@
 		"Image": "rbxassetid://18971134114",
 		"Max": 2,
 		"Offset": 0.5,
-		"Passive": {"Description": "Enemies take 100% burn damage over 3 seconds", "Name": "Burn"},
+		"Passive": {"Description": "Enemies take burn damage over 3 seconds", "Name": "Burn"},
 		"PlacePrice": 50000,
 		"Rarity": "Nightmare",
 		"Type": "Nuke Burn",
 		"Upgrades": [
-			{"Burn": 39000, "BurnTime": 3, "Cooldown": 2, "Damage": 13000, "Price": 0, "Range": 25},
-			{"Burn": 45000, "BurnTime": 3, "Cooldown": 2, "Damage": 15000, "Price": 55000, "Range": 28},
-			{"Burn": 51000, "BurnTime": 3, "Cooldown": 2, "Damage": 17000, "Price": 60000, "Range": 31},
-			{"Burn": 57000, "BurnTime": 3, "Cooldown": 2, "Damage": 19000, "Price": 65000, "Range": 34},
-			{"Burn": 63000, "BurnTime": 3, "Cooldown": 2, "Damage": 21000, "Price": 70000, "Range": 38}
+			{"Burn": 45000, "BurnTime": 3, "Cooldown": 2, "Damage": 75000, "Price": 0, "Range": 30},
+			{"Burn": 47500, "BurnTime": 3, "Cooldown": 2, "Damage": 77500, "Price": 55000, "Range": 33},
+			{"Burn": 50000, "BurnTime": 3, "Cooldown": 2, "Damage": 80000, "Price": 60000, "Range": 36},
+			{"Burn": 52500, "BurnTime": 3, "Cooldown": 2, "Damage": 82500, "Price": 65000, "Range": 39},
+			{"Burn": 55000, "BurnTime": 3, "Cooldown": 2, "Damage": 85000, "Price": 70000, "Range": 42}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
