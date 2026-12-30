@@ -4823,6 +4823,7 @@
 		},
 		"PlacePrice": 55000,
 		"Rarity": "Apex",
+		"SummonKeepWalking": true,
 		"Synergy": {"Bonus": 0.25, "Match": ["=Astral Bonnie", "=Planet Buster Scott"]},
 		"Type": "Pierce + Summon",
 		"Upgrades": [
