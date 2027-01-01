@@ -740,7 +740,7 @@
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
 	"Chicazilla": {
-		"Ability": {"Charge": 5, "Cooldown": 25, "Duration": 10, "Kind": "Beam", "Multi": 1.8, "Tick": 1},
+		"Ability": {"Animation": "Special", "Charge": 5, "Cooldown": 25, "Duration": 10, "Kind": "Beam", "Multi": 1.8, "Tick": 1},
 		"Image": "rbxassetid://85789248456776",
 		"Max": 1,
 		"Offset": 2.7,
@@ -4185,16 +4185,16 @@
 		"Image": "rbxassetid://120386866285195",
 		"Max": 1,
 		"Offset": 0,
-		"Passive": {"Description": "The first unit on your team gets an extra placement", "Name": "Joker"},
+		"Passive": {"Description": "The first unit on your team gets an extra placement (2 extra if shiny)", "Name": "Joker"},
 		"PlacePrice": 60000,
 		"Rarity": "Apex",
-		"SlotPlacement": {"Amount": 1, "Slot": 1},
+		"SlotPlacement": {"Amount": 1, "ShinyAmount": 2, "Slot": 1},
 		"Type": "Pierce + Passive",
 		"Upgrades": [
-			{"Cooldown": 3, "Damage": 142857, "Price": 0, "Range": 28},
-			{"Cooldown": 3, "Damage": 171429, "Price": 65000, "Range": 31},
-			{"Cooldown": 3, "Damage": 200000, "Price": 70000, "Range": 34},
-			{"Cooldown": 3, "Damage": 240000, "Price": 80000, "Range": 38}
+			{"Cooldown": 2, "Damage": 142857, "Price": 0, "Range": 28},
+			{"Cooldown": 2, "Damage": 171429, "Price": 65000, "Range": 31},
+			{"Cooldown": 2, "Damage": 200000, "Price": 70000, "Range": 34},
+			{"Cooldown": 2, "Damage": 240000, "Price": 80000, "Range": 38}
 		],
 		"hitboxOffset": {"X": 0, "Y": 0, "Z": 0}
 	},
